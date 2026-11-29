@@ -4585,5 +4585,46 @@
       "score_version": 2
     }
   },
-  "nba-2026-11-28": {}
+  "nba-2026-11-28": {
+    "1604": {
+      "count": 1,
+      "baseline": 8.04,
+      "score_version": 2
+    },
+    "2275": {
+      "count": 1,
+      "baseline": 6.96,
+      "score_version": 2
+    },
+    "1998": {
+      "count": 1,
+      "baseline": 14.66,
+      "score_version": 2
+    },
+    "1707": {
+      "count": 1,
+      "baseline": 7.08,
+      "score_version": 2
+    },
+    "2482": {
+      "count": 1,
+      "baseline": 13.65,
+      "score_version": 2
+    },
+    "4869": {
+      "count": 1,
+      "baseline": 6.71,
+      "score_version": 2
+    },
+    "1925": {
+      "count": 1,
+      "baseline": 7.48,
+      "score_version": 2
+    },
+    "2463": {
+      "count": 1,
+      "baseline": 7.71,
+      "score_version": 2
+    }
+  }
 }
