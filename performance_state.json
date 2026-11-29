@@ -144,12 +144,6 @@
     ],
     "nba:1801": [
       {
-        "date": "2026-10-22",
-        "score": 2.21,
-        "qualifies": false,
-        "minutes": 19.6
-      },
-      {
         "date": "2026-10-25",
         "score": 7.44,
         "qualifies": true,
@@ -214,6 +208,12 @@
         "score": 8.07,
         "qualifies": true,
         "minutes": 26.23
+      },
+      {
+        "date": "2026-11-28",
+        "score": 0.9,
+        "qualifies": false,
+        "minutes": 24.28
       }
     ],
     "nba:1872": [
@@ -366,12 +366,6 @@
     ],
     "nba:1957": [
       {
-        "date": "2026-11-02",
-        "score": 5.58,
-        "qualifies": false,
-        "minutes": 38.6
-      },
-      {
         "date": "2026-11-04",
         "score": -0.76,
         "qualifies": false,
@@ -436,6 +430,12 @@
         "score": -1.89,
         "qualifies": false,
         "minutes": 37.43
+      },
+      {
+        "date": "2026-11-28",
+        "score": -4.13,
+        "qualifies": false,
+        "minutes": 35.15
       }
     ],
     "nba:2065": [
@@ -662,12 +662,6 @@
     ],
     "nba:2772": [
       {
-        "date": "2026-10-31",
-        "score": -4.32,
-        "qualifies": false,
-        "minutes": 26.37
-      },
-      {
         "date": "2026-11-02",
         "score": -1.01,
         "qualifies": false,
@@ -732,6 +726,12 @@
         "score": -0.46,
         "qualifies": false,
         "minutes": 31.1
+      },
+      {
+        "date": "2026-11-28",
+        "score": 2.09,
+        "qualifies": false,
+        "minutes": 33.3
       }
     ],
     "nba:4752": [
@@ -884,12 +884,6 @@
     ],
     "nba:1141": [
       {
-        "date": "2026-11-04",
-        "score": -2.07,
-        "qualifies": false,
-        "minutes": 21.18
-      },
-      {
         "date": "2026-11-06",
         "score": -0.52,
         "qualifies": false,
@@ -954,15 +948,15 @@
         "score": -3.35,
         "qualifies": false,
         "minutes": 21.32
+      },
+      {
+        "date": "2026-11-28",
+        "score": 4.61,
+        "qualifies": false,
+        "minutes": 25.38
       }
     ],
     "nba:1934": [
-      {
-        "date": "2026-11-04",
-        "score": 1.97,
-        "qualifies": false,
-        "minutes": 25.57
-      },
       {
         "date": "2026-11-06",
         "score": -2.4,
@@ -1028,6 +1022,12 @@
         "score": 3.61,
         "qualifies": false,
         "minutes": 31.38
+      },
+      {
+        "date": "2026-11-28",
+        "score": -5.46,
+        "qualifies": false,
+        "minutes": 31.5
       }
     ],
     "nba:2146": [
@@ -2364,12 +2364,6 @@
     ],
     "nba:2126": [
       {
-        "date": "2026-11-02",
-        "score": 3.92,
-        "qualifies": false,
-        "minutes": 36.48
-      },
-      {
         "date": "2026-11-04",
         "score": -2.76,
         "qualifies": false,
@@ -2434,6 +2428,12 @@
         "score": -9.96,
         "qualifies": false,
         "minutes": 29.22
+      },
+      {
+        "date": "2026-11-28",
+        "score": -6.12,
+        "qualifies": false,
+        "minutes": 25.52
       }
     ],
     "nba:2128": [
@@ -2656,12 +2656,6 @@
     ],
     "nba:2713": [
       {
-        "date": "2026-11-04",
-        "score": -7.5,
-        "qualifies": false,
-        "minutes": 24.78
-      },
-      {
         "date": "2026-11-06",
         "score": 9.25,
         "qualifies": true,
@@ -2726,15 +2720,15 @@
         "score": -7.35,
         "qualifies": false,
         "minutes": 27.57
+      },
+      {
+        "date": "2026-11-28",
+        "score": -5.48,
+        "qualifies": false,
+        "minutes": 30.98
       }
     ],
     "nba:2749": [
-      {
-        "date": "2026-10-20",
-        "score": -2.3,
-        "qualifies": false,
-        "minutes": 9.58
-      },
       {
         "date": "2026-10-22",
         "score": -2.87,
@@ -2800,6 +2794,12 @@
         "score": 0.12,
         "qualifies": false,
         "minutes": 13.77
+      },
+      {
+        "date": "2026-11-28",
+        "score": -2.9,
+        "qualifies": false,
+        "minutes": 27.25
       }
     ],
     "nba:4754": [
@@ -3318,12 +3318,6 @@
     ],
     "nba:2477": [
       {
-        "date": "2026-10-24",
-        "score": -0.08,
-        "qualifies": false,
-        "minutes": 12.03
-      },
-      {
         "date": "2026-11-06",
         "score": 0.53,
         "qualifies": false,
@@ -3388,6 +3382,12 @@
         "score": -3.68,
         "qualifies": false,
         "minutes": 22.72
+      },
+      {
+        "date": "2026-11-28",
+        "score": -5.47,
+        "qualifies": false,
+        "minutes": 22.77
       }
     ],
     "nba:2608": [
@@ -3614,12 +3614,6 @@
     ],
     "nba:4737": [
       {
-        "date": "2026-11-04",
-        "score": -3.65,
-        "qualifies": false,
-        "minutes": 35.48
-      },
-      {
         "date": "2026-11-06",
         "score": 6.26,
         "qualifies": true,
@@ -3684,6 +3678,12 @@
         "score": -0.71,
         "qualifies": false,
         "minutes": 32.02
+      },
+      {
+        "date": "2026-11-28",
+        "score": -2.46,
+        "qualifies": false,
+        "minutes": 31.15
       }
     ],
     "nba:4888": [
@@ -3836,12 +3836,6 @@
     ],
     "nba:1983": [
       {
-        "date": "2026-11-04",
-        "score": -7.11,
-        "qualifies": false,
-        "minutes": 9.7
-      },
-      {
         "date": "2026-11-06",
         "score": -2.67,
         "qualifies": false,
@@ -3906,6 +3900,12 @@
         "score": 5.54,
         "qualifies": false,
         "minutes": 25.2
+      },
+      {
+        "date": "2026-11-28",
+        "score": -4.39,
+        "qualifies": false,
+        "minutes": 17.53
       }
     ],
     "nba:2142": [
@@ -4246,12 +4246,6 @@
     ],
     "nba:1604": [
       {
-        "date": "2026-10-30",
-        "score": -4.24,
-        "qualifies": false,
-        "minutes": 22.28
-      },
-      {
         "date": "2026-11-01",
         "score": -1.05,
         "qualifies": false,
@@ -4316,6 +4310,12 @@
         "score": -2.02,
         "qualifies": false,
         "minutes": 16.65
+      },
+      {
+        "date": "2026-11-28",
+        "score": 7.71,
+        "qualifies": true,
+        "minutes": 36.6
       }
     ],
     "nba:1671": [
@@ -4806,12 +4806,6 @@
     ],
     "nba:2145": [
       {
-        "date": "2026-11-02",
-        "score": -1.86,
-        "qualifies": false,
-        "minutes": 18.82
-      },
-      {
         "date": "2026-11-04",
         "score": 1.67,
         "qualifies": false,
@@ -4876,6 +4870,12 @@
         "score": 0.01,
         "qualifies": false,
         "minutes": 20.08
+      },
+      {
+        "date": "2026-11-28",
+        "score": 0.98,
+        "qualifies": false,
+        "minutes": 35.82
       }
     ],
     "nba:2286": [
@@ -5190,12 +5190,6 @@
     ],
     "nba:2447": [
       {
-        "date": "2026-11-02",
-        "score": 2.55,
-        "qualifies": false,
-        "minutes": 26.95
-      },
-      {
         "date": "2026-11-04",
         "score": -0.55,
         "qualifies": false,
@@ -5260,6 +5254,12 @@
         "score": -4.61,
         "qualifies": false,
         "minutes": 14.95
+      },
+      {
+        "date": "2026-11-28",
+        "score": 6.1,
+        "qualifies": true,
+        "minutes": 23.33
       }
     ],
     "nba:2449": [
@@ -5384,6 +5384,12 @@
         "score": -5.03,
         "qualifies": false,
         "minutes": 4.78
+      },
+      {
+        "date": "2026-11-28",
+        "score": 14.99,
+        "qualifies": true,
+        "minutes": 27.75
       }
     ],
     "nba:2537": [
@@ -6210,12 +6216,6 @@
     ],
     "nba:4764": [
       {
-        "date": "2026-11-02",
-        "score": -1.82,
-        "qualifies": false,
-        "minutes": 3.48
-      },
-      {
         "date": "2026-11-04",
         "score": -2.11,
         "qualifies": false,
@@ -6280,6 +6280,12 @@
         "score": -3.0,
         "qualifies": false,
         "minutes": 12.27
+      },
+      {
+        "date": "2026-11-28",
+        "score": 1.75,
+        "qualifies": false,
+        "minutes": 15.83
       }
     ],
     "nba:4778": [
@@ -7658,12 +7664,6 @@
     ],
     "nba:2120": [
       {
-        "date": "2026-11-02",
-        "score": -5.82,
-        "qualifies": false,
-        "minutes": 21.33
-      },
-      {
         "date": "2026-11-04",
         "score": -1.94,
         "qualifies": false,
@@ -7728,6 +7728,12 @@
         "score": -2.43,
         "qualifies": false,
         "minutes": 31.35
+      },
+      {
+        "date": "2026-11-28",
+        "score": -6.25,
+        "qualifies": false,
+        "minutes": 23.98
       }
     ],
     "nba:2161": [
@@ -8350,12 +8356,6 @@
     ],
     "nba:2445": [
       {
-        "date": "2026-11-02",
-        "score": 1.27,
-        "qualifies": false,
-        "minutes": 36.13
-      },
-      {
         "date": "2026-11-04",
         "score": 1.15,
         "qualifies": false,
@@ -8420,6 +8420,12 @@
         "score": 0.55,
         "qualifies": false,
         "minutes": 32.07
+      },
+      {
+        "date": "2026-11-28",
+        "score": 1.04,
+        "qualifies": false,
+        "minutes": 27.45
       }
     ],
     "nba:2474": [
@@ -8776,12 +8782,6 @@
     ],
     "nba:2719": [
       {
-        "date": "2026-11-02",
-        "score": -1.91,
-        "qualifies": false,
-        "minutes": 16.52
-      },
-      {
         "date": "2026-11-04",
         "score": 5.3,
         "qualifies": false,
@@ -8846,6 +8846,12 @@
         "score": -4.66,
         "qualifies": false,
         "minutes": 15.13
+      },
+      {
+        "date": "2026-11-28",
+        "score": 2.25,
+        "qualifies": false,
+        "minutes": 18.97
       }
     ],
     "nba:2720": [
@@ -9902,6 +9908,12 @@
         "score": -1.09,
         "qualifies": false,
         "minutes": 10.3
+      },
+      {
+        "date": "2026-11-28",
+        "score": 2.04,
+        "qualifies": false,
+        "minutes": 8.48
       }
     ],
     "nba:1637": [
@@ -9980,12 +9992,6 @@
     ],
     "nba:1716": [
       {
-        "date": "2026-11-01",
-        "score": -5.15,
-        "qualifies": false,
-        "minutes": 35.5
-      },
-      {
         "date": "2026-11-04",
         "score": 3.94,
         "qualifies": false,
@@ -10050,15 +10056,15 @@
         "score": -7.01,
         "qualifies": false,
         "minutes": 24.95
+      },
+      {
+        "date": "2026-11-28",
+        "score": -6.03,
+        "qualifies": false,
+        "minutes": 29.85
       }
     ],
     "nba:1717": [
-      {
-        "date": "2026-10-30",
-        "score": 1.08,
-        "qualifies": false,
-        "minutes": 32.97
-      },
       {
         "date": "2026-11-02",
         "score": -0.29,
@@ -10124,6 +10130,12 @@
         "score": 3.67,
         "qualifies": false,
         "minutes": 33.63
+      },
+      {
+        "date": "2026-11-28",
+        "score": 0.44,
+        "qualifies": false,
+        "minutes": 23.02
       }
     ],
     "nba:1718": [
@@ -11650,12 +11662,6 @@
     ],
     "nba:4736": [
       {
-        "date": "2026-11-02",
-        "score": 5.11,
-        "qualifies": false,
-        "minutes": 14.47
-      },
-      {
         "date": "2026-11-04",
         "score": -0.21,
         "qualifies": false,
@@ -11720,6 +11726,12 @@
         "score": 2.14,
         "qualifies": false,
         "minutes": 11.1
+      },
+      {
+        "date": "2026-11-28",
+        "score": 0.59,
+        "qualifies": false,
+        "minutes": 12.62
       }
     ],
     "nba:4738": [
@@ -12156,12 +12168,6 @@
     ],
     "nba:4883": [
       {
-        "date": "2026-11-06",
-        "score": 7.62,
-        "qualifies": true,
-        "minutes": 38.05
-      },
-      {
         "date": "2026-11-08",
         "score": 1.11,
         "qualifies": false,
@@ -12226,6 +12232,12 @@
         "score": 1.21,
         "qualifies": false,
         "minutes": 27.83
+      },
+      {
+        "date": "2026-11-28",
+        "score": 4.22,
+        "qualifies": false,
+        "minutes": 37.1
       }
     ],
     "nba:1265": [
@@ -12304,12 +12316,6 @@
     ],
     "nba:1433": [
       {
-        "date": "2026-11-02",
-        "score": -3.49,
-        "qualifies": false,
-        "minutes": 32.72
-      },
-      {
         "date": "2026-11-04",
         "score": -1.9,
         "qualifies": false,
@@ -12374,6 +12380,12 @@
         "score": 0.32,
         "qualifies": false,
         "minutes": 32.65
+      },
+      {
+        "date": "2026-11-28",
+        "score": -3.63,
+        "qualifies": false,
+        "minutes": 25.4
       }
     ],
     "nba:1648": [
@@ -12452,12 +12464,6 @@
     ],
     "nba:1697": [
       {
-        "date": "2026-10-25",
-        "score": -8.78,
-        "qualifies": false,
-        "minutes": 7.05
-      },
-      {
         "date": "2026-11-04",
         "score": -8.58,
         "qualifies": false,
@@ -12522,15 +12528,15 @@
         "score": -6.5,
         "qualifies": false,
         "minutes": 23.55
+      },
+      {
+        "date": "2026-11-28",
+        "score": 3.16,
+        "qualifies": false,
+        "minutes": 34.02
       }
     ],
     "nba:1707": [
-      {
-        "date": "2026-10-26",
-        "score": -1.92,
-        "qualifies": false,
-        "minutes": 12.52
-      },
       {
         "date": "2026-10-28",
         "score": -2.64,
@@ -12596,6 +12602,12 @@
         "score": -0.34,
         "qualifies": false,
         "minutes": 27.08
+      },
+      {
+        "date": "2026-11-28",
+        "score": 7.87,
+        "qualifies": true,
+        "minutes": 31.72
       }
     ],
     "nba:1736": [
@@ -13650,12 +13662,6 @@
     ],
     "nba:2461": [
       {
-        "date": "2026-10-28",
-        "score": -1.59,
-        "qualifies": false,
-        "minutes": 35.3
-      },
-      {
         "date": "2026-10-30",
         "score": 2.92,
         "qualifies": false,
@@ -13720,6 +13726,12 @@
         "score": -1.02,
         "qualifies": false,
         "minutes": 25.55
+      },
+      {
+        "date": "2026-11-28",
+        "score": -5.95,
+        "qualifies": false,
+        "minutes": 37.57
       }
     ],
     "nba:2468": [
@@ -13798,12 +13810,6 @@
     ],
     "nba:2574": [
       {
-        "date": "2026-10-31",
-        "score": -6.31,
-        "qualifies": false,
-        "minutes": 28.15
-      },
-      {
         "date": "2026-11-02",
         "score": -4.71,
         "qualifies": false,
@@ -13868,6 +13874,12 @@
         "score": -1.3,
         "qualifies": false,
         "minutes": 35.83
+      },
+      {
+        "date": "2026-11-28",
+        "score": 1.37,
+        "qualifies": false,
+        "minutes": 26.25
       }
     ],
     "nba:2580": [
@@ -14256,12 +14268,6 @@
     ],
     "nba:2726": [
       {
-        "date": "2026-11-06",
-        "score": -5.88,
-        "qualifies": false,
-        "minutes": 12.88
-      },
-      {
         "date": "2026-11-08",
         "score": -5.32,
         "qualifies": false,
@@ -14326,6 +14332,12 @@
         "score": -1.16,
         "qualifies": false,
         "minutes": 19.57
+      },
+      {
+        "date": "2026-11-28",
+        "score": 7.77,
+        "qualifies": true,
+        "minutes": 30.83
       }
     ],
     "nba:1054": [
@@ -14516,12 +14528,6 @@
     ],
     "nba:1546": [
       {
-        "date": "2026-10-23",
-        "score": -6.83,
-        "qualifies": false,
-        "minutes": 21.4
-      },
-      {
         "date": "2026-10-30",
         "score": 1.52,
         "qualifies": false,
@@ -14586,6 +14592,12 @@
         "score": -3.32,
         "qualifies": false,
         "minutes": 17.65
+      },
+      {
+        "date": "2026-11-28",
+        "score": -0.03,
+        "qualifies": false,
+        "minutes": 20.67
       }
     ],
     "nba:1598": [
@@ -14621,12 +14633,6 @@
       }
     ],
     "nba:1620": [
-      {
-        "date": "2026-11-01",
-        "score": -3.61,
-        "qualifies": false,
-        "minutes": 25.77
-      },
       {
         "date": "2026-11-04",
         "score": -1.48,
@@ -14692,6 +14698,12 @@
         "score": -1.29,
         "qualifies": false,
         "minutes": 8.32
+      },
+      {
+        "date": "2026-11-28",
+        "score": 2.38,
+        "qualifies": false,
+        "minutes": 10.3
       }
     ],
     "nba:1752": [
@@ -14814,12 +14826,6 @@
     ],
     "nba:1871": [
       {
-        "date": "2026-11-02",
-        "score": -1.79,
-        "qualifies": false,
-        "minutes": 5.28
-      },
-      {
         "date": "2026-11-04",
         "score": -2.0,
         "qualifies": false,
@@ -14884,6 +14890,12 @@
         "score": 1.46,
         "qualifies": false,
         "minutes": 10.15
+      },
+      {
+        "date": "2026-11-28",
+        "score": 2.21,
+        "qualifies": false,
+        "minutes": 13.05
       }
     ],
     "nba:1950": [
@@ -15628,12 +15640,6 @@
     ],
     "nba:2156": [
       {
-        "date": "2026-10-26",
-        "score": -5.4,
-        "qualifies": false,
-        "minutes": 20.08
-      },
-      {
         "date": "2026-10-28",
         "score": 10.24,
         "qualifies": true,
@@ -15698,6 +15704,12 @@
         "score": -4.94,
         "qualifies": false,
         "minutes": 24.88
+      },
+      {
+        "date": "2026-11-28",
+        "score": -3.58,
+        "qualifies": false,
+        "minutes": 30.22
       }
     ],
     "nba:2157": [
@@ -15968,12 +15980,6 @@
     ],
     "nba:2417": [
       {
-        "date": "2026-11-04",
-        "score": -0.6,
-        "qualifies": false,
-        "minutes": 20.18
-      },
-      {
         "date": "2026-11-06",
         "score": 1.87,
         "qualifies": false,
@@ -16038,6 +16044,12 @@
         "score": -0.2,
         "qualifies": false,
         "minutes": 5.15
+      },
+      {
+        "date": "2026-11-28",
+        "score": -5.89,
+        "qualifies": false,
+        "minutes": 23.6
       }
     ],
     "nba:2422": [
@@ -16190,12 +16202,6 @@
     ],
     "nba:2463": [
       {
-        "date": "2026-11-02",
-        "score": -5.07,
-        "qualifies": false,
-        "minutes": 17.33
-      },
-      {
         "date": "2026-11-04",
         "score": 2.45,
         "qualifies": false,
@@ -16260,6 +16266,12 @@
         "score": 8.43,
         "qualifies": true,
         "minutes": 30.32
+      },
+      {
+        "date": "2026-11-28",
+        "score": 9.56,
+        "qualifies": true,
+        "minutes": 38.33
       }
     ],
     "nba:2488": [
@@ -16376,12 +16388,6 @@
     ],
     "nba:2563": [
       {
-        "date": "2026-11-01",
-        "score": -0.41,
-        "qualifies": false,
-        "minutes": 19.58
-      },
-      {
         "date": "2026-11-02",
         "score": -1.54,
         "qualifies": false,
@@ -16446,6 +16452,12 @@
         "score": 0.01,
         "qualifies": false,
         "minutes": 14.95
+      },
+      {
+        "date": "2026-11-28",
+        "score": -3.58,
+        "qualifies": false,
+        "minutes": 9.8
       }
     ],
     "nba:2567": [
@@ -17604,12 +17616,6 @@
     ],
     "nba:1595": [
       {
-        "date": "2026-11-02",
-        "score": 6.96,
-        "qualifies": true,
-        "minutes": 30.98
-      },
-      {
         "date": "2026-11-04",
         "score": 10.82,
         "qualifies": true,
@@ -17674,6 +17680,12 @@
         "score": 0.26,
         "qualifies": false,
         "minutes": 29.25
+      },
+      {
+        "date": "2026-11-28",
+        "score": -3.63,
+        "qualifies": false,
+        "minutes": 14.9
       }
     ],
     "nba:1883": [
@@ -18196,12 +18208,6 @@
     ],
     "nba:2119": [
       {
-        "date": "2026-10-28",
-        "score": -5.9,
-        "qualifies": false,
-        "minutes": 21.53
-      },
-      {
         "date": "2026-11-04",
         "score": -3.61,
         "qualifies": false,
@@ -18266,6 +18272,12 @@
         "score": -3.91,
         "qualifies": false,
         "minutes": 15.08
+      },
+      {
+        "date": "2026-11-28",
+        "score": 1.72,
+        "qualifies": false,
+        "minutes": 21.83
       }
     ],
     "nba:2285": [
@@ -18344,12 +18356,6 @@
     ],
     "nba:2308": [
       {
-        "date": "2026-11-02",
-        "score": 10.73,
-        "qualifies": true,
-        "minutes": 37.73
-      },
-      {
         "date": "2026-11-04",
         "score": 0.78,
         "qualifies": false,
@@ -18414,6 +18420,12 @@
         "score": 0.9,
         "qualifies": false,
         "minutes": 31.93
+      },
+      {
+        "date": "2026-11-28",
+        "score": -1.54,
+        "qualifies": false,
+        "minutes": 31.43
       }
     ],
     "nba:2316": [
@@ -18962,12 +18974,6 @@
     ],
     "nba:2835": [
       {
-        "date": "2026-11-02",
-        "score": -9.86,
-        "qualifies": false,
-        "minutes": 23.25
-      },
-      {
         "date": "2026-11-04",
         "score": -1.27,
         "qualifies": false,
@@ -19032,6 +19038,12 @@
         "score": -1.45,
         "qualifies": false,
         "minutes": 33.83
+      },
+      {
+        "date": "2026-11-28",
+        "score": -1.02,
+        "qualifies": false,
+        "minutes": 35.38
       }
     ],
     "nba:4750": [
@@ -20538,12 +20550,6 @@
     ],
     "nba:1946": [
       {
-        "date": "2026-11-04",
-        "score": -1.35,
-        "qualifies": false,
-        "minutes": 28.77
-      },
-      {
         "date": "2026-11-06",
         "score": -3.41,
         "qualifies": false,
@@ -20608,6 +20614,12 @@
         "score": 7.06,
         "qualifies": true,
         "minutes": 25.0
+      },
+      {
+        "date": "2026-11-28",
+        "score": -0.55,
+        "qualifies": false,
+        "minutes": 21.98
       }
     ],
     "nba:4922": [
@@ -25150,12 +25162,6 @@
     ],
     "nba:2144": [
       {
-        "date": "2026-10-30",
-        "score": -3.5,
-        "qualifies": false,
-        "minutes": 20.98
-      },
-      {
         "date": "2026-11-01",
         "score": -3.91,
         "qualifies": false,
@@ -25220,6 +25226,12 @@
         "score": -4.44,
         "qualifies": false,
         "minutes": 23.85
+      },
+      {
+        "date": "2026-11-28",
+        "score": 5.27,
+        "qualifies": false,
+        "minutes": 35.23
       }
     ],
     "nba:4886": [
@@ -26050,6 +26062,12 @@
         "score": -0.23,
         "qualifies": false,
         "minutes": 12.0
+      },
+      {
+        "date": "2026-11-28",
+        "score": 2.69,
+        "qualifies": false,
+        "minutes": 5.83
       }
     ],
     "nba:1777": [
@@ -26290,6 +26308,12 @@
         "score": 1.5,
         "qualifies": false,
         "minutes": 12.0
+      },
+      {
+        "date": "2026-11-28",
+        "score": 0.03,
+        "qualifies": false,
+        "minutes": 4.47
       }
     ],
     "nba:2748": [
@@ -26316,6 +26340,12 @@
         "score": -1.2,
         "qualifies": false,
         "minutes": 7.48
+      },
+      {
+        "date": "2026-11-28",
+        "score": -3.48,
+        "qualifies": false,
+        "minutes": 12.13
       }
     ],
     "nba:4757": [
@@ -58982,12 +59012,6 @@
     ],
     "nba:2617": [
       {
-        "date": "2026-11-01",
-        "score": -3.69,
-        "qualifies": false,
-        "minutes": 18.33
-      },
-      {
         "date": "2026-11-02",
         "score": 4.78,
         "qualifies": false,
@@ -59052,6 +59076,12 @@
         "score": -0.18,
         "qualifies": false,
         "minutes": 20.77
+      },
+      {
+        "date": "2026-11-28",
+        "score": -0.57,
+        "qualifies": false,
+        "minutes": 12.82
       }
     ],
     "nba:4746": [
@@ -73348,6 +73378,12 @@
         "score": 1.34,
         "qualifies": false,
         "minutes": 11.48
+      },
+      {
+        "date": "2026-11-28",
+        "score": -1.09,
+        "qualifies": false,
+        "minutes": 21.03
       }
     ],
     "nfl:2064": [
@@ -77876,6 +77912,12 @@
         "score": 0.9,
         "qualifies": false,
         "minutes": 9.22
+      },
+      {
+        "date": "2026-11-28",
+        "score": -0.98,
+        "qualifies": false,
+        "minutes": 0.4
       }
     ],
     "nba:2579": [
@@ -77980,12 +78022,6 @@
     ],
     "nba:4884": [
       {
-        "date": "2026-11-06",
-        "score": -0.39,
-        "qualifies": false,
-        "minutes": 15.02
-      },
-      {
         "date": "2026-11-08",
         "score": 5.09,
         "qualifies": false,
@@ -78050,6 +78086,12 @@
         "score": -3.29,
         "qualifies": false,
         "minutes": 13.05
+      },
+      {
+        "date": "2026-11-28",
+        "score": -7.14,
+        "qualifies": false,
+        "minutes": 19.62
       }
     ],
     "nba:4896": [
@@ -78130,12 +78172,6 @@
     ],
     "nba:4889": [
       {
-        "date": "2026-11-04",
-        "score": 8.29,
-        "qualifies": true,
-        "minutes": 21.93
-      },
-      {
         "date": "2026-11-06",
         "score": 4.34,
         "qualifies": false,
@@ -78200,6 +78236,12 @@
         "score": -0.65,
         "qualifies": false,
         "minutes": 23.98
+      },
+      {
+        "date": "2026-11-28",
+        "score": -0.28,
+        "qualifies": false,
+        "minutes": 17.08
       }
     ],
     "nfl:11533": [
@@ -83346,6 +83388,12 @@
         "score": -0.14,
         "qualifies": false,
         "minutes": 6.3
+      },
+      {
+        "date": "2026-11-28",
+        "score": -1.22,
+        "qualifies": false,
+        "minutes": 7.07
       }
     ],
     "nba:2779": [
@@ -83366,6 +83414,12 @@
         "score": -0.31,
         "qualifies": false,
         "minutes": 0.43
+      },
+      {
+        "date": "2026-11-28",
+        "score": 2.53,
+        "qualifies": false,
+        "minutes": 4.58
       }
     ],
     "nba:4786": [
@@ -83546,6 +83600,12 @@
         "score": -0.77,
         "qualifies": false,
         "minutes": 15.83
+      },
+      {
+        "date": "2026-11-28",
+        "score": 0.76,
+        "qualifies": false,
+        "minutes": 5.25
       }
     ],
     "nba:1704": [
@@ -84216,12 +84276,6 @@
     ],
     "nba:4783": [
       {
-        "date": "2026-10-31",
-        "score": -0.36,
-        "qualifies": false,
-        "minutes": 13.68
-      },
-      {
         "date": "2026-11-02",
         "score": 2.06,
         "qualifies": false,
@@ -84286,6 +84340,12 @@
         "score": -2.78,
         "qualifies": false,
         "minutes": 25.03
+      },
+      {
+        "date": "2026-11-28",
+        "score": 3.69,
+        "qualifies": false,
+        "minutes": 24.23
       }
     ],
     "nba:2582": [
@@ -94778,6 +94838,12 @@
         "score": -3.26,
         "qualifies": false,
         "minutes": 10.9
+      },
+      {
+        "date": "2026-11-28",
+        "score": -0.66,
+        "qualifies": false,
+        "minutes": 11.98
       }
     ],
     "nba:2037": [
@@ -95090,6 +95156,12 @@
         "score": -0.53,
         "qualifies": false,
         "minutes": 14.55
+      },
+      {
+        "date": "2026-11-28",
+        "score": 0.45,
+        "qualifies": false,
+        "minutes": 24.25
       }
     ],
     "nba:2576": [
@@ -95122,6 +95194,12 @@
         "score": 5.34,
         "qualifies": false,
         "minutes": 20.53
+      },
+      {
+        "date": "2026-11-28",
+        "score": -2.21,
+        "qualifies": false,
+        "minutes": 16.05
       }
     ],
     "nba:2032": [
@@ -95172,6 +95250,12 @@
         "score": 1.22,
         "qualifies": false,
         "minutes": 28.67
+      },
+      {
+        "date": "2026-11-28",
+        "score": -1.59,
+        "qualifies": false,
+        "minutes": 17.78
       }
     ],
     "nfl:5043": [
@@ -96964,6 +97048,12 @@
         "score": 2.57,
         "qualifies": false,
         "minutes": 10.37
+      },
+      {
+        "date": "2026-11-28",
+        "score": 1.02,
+        "qualifies": false,
+        "minutes": 14.47
       }
     ],
     "nfl:12938": [
@@ -97430,6 +97520,12 @@
         "score": -1.24,
         "qualifies": false,
         "minutes": 4.87
+      },
+      {
+        "date": "2026-11-28",
+        "score": -1.8,
+        "qualifies": false,
+        "minutes": 19.52
       }
     ],
     "nfl:5872": [
@@ -97770,6 +97866,12 @@
         "score": -1.22,
         "qualifies": false,
         "minutes": 8.83
+      },
+      {
+        "date": "2026-11-28",
+        "score": 0.2,
+        "qualifies": false,
+        "minutes": 28.35
       }
     ],
     "nfl:5892": [
@@ -98296,6 +98398,14 @@
         "score": -0.36,
         "qualifies": false,
         "minutes": 1.08
+      }
+    ],
+    "nba:4863": [
+      {
+        "date": "2026-11-28",
+        "score": 1.02,
+        "qualifies": false,
+        "minutes": 12.18
       }
     ]
   }
