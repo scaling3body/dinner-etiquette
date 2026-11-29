@@ -4501,6 +4501,121 @@
       "count": 1,
       "baseline": 28.0,
       "score_version": 2
+    },
+    "12507": {
+      "count": 1,
+      "baseline": 14.7,
+      "score_version": 2
+    },
+    "5995": {
+      "count": 1,
+      "baseline": 12.5,
+      "score_version": 2
+    },
+    "5844": {
+      "count": 1,
+      "baseline": 13.3,
+      "score_version": 2
+    },
+    "NYJ": {
+      "count": 1,
+      "baseline": 13.0,
+      "score_version": 2
+    },
+    "8408": {
+      "count": 1,
+      "baseline": 12.5,
+      "score_version": 2
+    },
+    "8132": {
+      "count": 1,
+      "baseline": 12.1,
+      "score_version": 2
+    },
+    "12522": {
+      "count": 1,
+      "baseline": 24.42,
+      "score_version": 2
+    },
+    "5119": {
+      "count": 1,
+      "baseline": 12.0,
+      "score_version": 2
+    },
+    "13285": {
+      "count": 1,
+      "baseline": 20.0,
+      "score_version": 2
+    },
+    "10219": {
+      "count": 1,
+      "baseline": 21.8,
+      "score_version": 2
+    },
+    "13279": {
+      "count": 1,
+      "baseline": 14.1,
+      "score_version": 2
+    },
+    "9509": {
+      "count": 1,
+      "baseline": 24.3,
+      "score_version": 2
+    },
+    "11786": {
+      "count": 1,
+      "baseline": 15.0,
+      "score_version": 2
+    },
+    "11628": {
+      "count": 1,
+      "baseline": 12.3,
+      "score_version": 2
+    },
+    "11306": {
+      "count": 1,
+      "baseline": 16.9,
+      "score_version": 2
+    },
+    "7611": {
+      "count": 1,
+      "baseline": 18.4,
+      "score_version": 2
+    },
+    "11625": {
+      "count": 1,
+      "baseline": 12.5,
+      "score_version": 2
+    },
+    "8144": {
+      "count": 1,
+      "baseline": 12.9,
+      "score_version": 2
+    },
+    "9997": {
+      "count": 1,
+      "baseline": 17.0,
+      "score_version": 2
+    },
+    "3451": {
+      "count": 1,
+      "baseline": 18.0,
+      "score_version": 2
+    },
+    "12185": {
+      "count": 1,
+      "baseline": 14.0,
+      "score_version": 2
+    },
+    "6813": {
+      "count": 1,
+      "baseline": 29.9,
+      "score_version": 2
+    },
+    "MIN": {
+      "count": 1,
+      "baseline": 12.0,
+      "score_version": 2
     }
   },
   "nba-2026-11-27": {
@@ -4636,5 +4751,6 @@
       "baseline": 7.77,
       "score_version": 2
     }
-  }
+  },
+  "nba-2026-11-29": {}
 }
