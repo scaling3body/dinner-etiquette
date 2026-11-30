@@ -4661,6 +4661,11 @@
       "count": 1,
       "baseline": 17.8,
       "score_version": 2
+    },
+    "6083": {
+      "count": 1,
+      "baseline": 13.0,
+      "score_version": 2
     }
   },
   "nba-2026-11-27": {
@@ -4861,6 +4866,16 @@
     "2580": {
       "count": 1,
       "baseline": 9.94,
+      "score_version": 2
+    },
+    "2255": {
+      "count": 1,
+      "baseline": 8.83,
+      "score_version": 2
+    },
+    "2152": {
+      "count": 1,
+      "baseline": 6.87,
       "score_version": 2
     }
   }
