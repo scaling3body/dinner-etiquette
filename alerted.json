@@ -4974,6 +4974,63 @@
       "count": 1,
       "baseline": 6.53,
       "score_version": 2
+    },
+    "4753": {
+      "count": 1,
+      "baseline": 6.45,
+      "score_version": 2
+    }
+  },
+  "nba-2026-12-01": {
+    "2007": {
+      "count": 1,
+      "baseline": 6.52,
+      "score_version": 2
+    },
+    "2492": {
+      "count": 1,
+      "baseline": 7.74,
+      "score_version": 2
+    },
+    "2576": {
+      "count": 1,
+      "baseline": 9.9,
+      "score_version": 2
+    },
+    "1698": {
+      "count": 1,
+      "baseline": 11.39,
+      "score_version": 2
+    },
+    "2139": {
+      "count": 1,
+      "baseline": 7.91,
+      "score_version": 2
+    },
+    "2613": {
+      "count": 1,
+      "baseline": 6.31,
+      "score_version": 2
+    },
+    "1716": {
+      "count": 1,
+      "baseline": 6.09,
+      "score_version": 2
+    },
+    "2835": {
+      "count": 1,
+      "baseline": 7.56,
+      "score_version": 2
+    },
+    "1602": {
+      "count": 1,
+      "baseline": 8.93,
+      "score_version": 2
+    },
+    "2488": {
+      "count": 1,
+      "baseline": 6.74,
+      "score_version": 2
     }
   }
 }
