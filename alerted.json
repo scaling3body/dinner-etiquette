@@ -5032,5 +5032,147 @@
       "baseline": 6.74,
       "score_version": 2
     }
+  },
+  "nba-2026-12-02": {
+    "2054": {
+      "count": 1,
+      "baseline": 6.77,
+      "score_version": 2
+    },
+    "2061": {
+      "count": 1,
+      "baseline": 6.35,
+      "score_version": 2
+    },
+    "4750": {
+      "count": 1,
+      "baseline": 6.54,
+      "score_version": 2
+    },
+    "1178": {
+      "count": 1,
+      "baseline": 6.99,
+      "score_version": 2
+    },
+    "1957": {
+      "count": 1,
+      "baseline": 7.03,
+      "score_version": 2
+    },
+    "2711": {
+      "count": 1,
+      "baseline": 13.26,
+      "score_version": 2
+    },
+    "1831": {
+      "count": 1,
+      "baseline": 7.86,
+      "score_version": 2
+    },
+    "2131": {
+      "count": 1,
+      "baseline": 6.29,
+      "score_version": 2
+    },
+    "2417": {
+      "count": 1,
+      "baseline": 7.93,
+      "score_version": 2
+    },
+    "4880": {
+      "count": 1,
+      "baseline": 9.06,
+      "score_version": 2
+    },
+    "4881": {
+      "count": 1,
+      "baseline": 6.6,
+      "score_version": 2
+    },
+    "2126": {
+      "count": 1,
+      "baseline": 8.68,
+      "score_version": 2
+    },
+    "2329": {
+      "count": 1,
+      "baseline": 6.46,
+      "score_version": 2
+    },
+    "2644": {
+      "count": 1,
+      "baseline": 12.2,
+      "score_version": 2
+    },
+    "4760": {
+      "count": 1,
+      "baseline": 10.82,
+      "score_version": 2
+    },
+    "4871": {
+      "count": 1,
+      "baseline": 9.08,
+      "score_version": 2
+    },
+    "1736": {
+      "count": 1,
+      "baseline": 9.42,
+      "score_version": 2
+    },
+    "2029": {
+      "count": 1,
+      "baseline": 7.02,
+      "score_version": 2
+    },
+    "2748": {
+      "count": 1,
+      "baseline": 6.24,
+      "score_version": 2
+    },
+    "4747": {
+      "count": 1,
+      "baseline": 8.96,
+      "score_version": 2
+    },
+    "4787": {
+      "count": 1,
+      "baseline": 6.36,
+      "score_version": 2
+    },
+    "4896": {
+      "count": 1,
+      "baseline": 8.6,
+      "score_version": 2
+    },
+    "1799": {
+      "count": 1,
+      "baseline": 7.91,
+      "score_version": 2
+    },
+    "1970": {
+      "count": 1,
+      "baseline": 11.4,
+      "score_version": 2
+    },
+    "2058": {
+      "count": 1,
+      "baseline": 6.14,
+      "score_version": 2
+    },
+    "2280": {
+      "count": 1,
+      "baseline": 6.28,
+      "score_version": 2
+    },
+    "2303": {
+      "count": 1,
+      "baseline": 8.74,
+      "score_version": 2
+    },
+    "2726": {
+      "count": 1,
+      "baseline": 7.95,
+      "score_version": 2
+    }
   }
 }
