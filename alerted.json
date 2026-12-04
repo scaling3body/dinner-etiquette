@@ -5174,5 +5174,38 @@
       "baseline": 7.95,
       "score_version": 2
     }
-  }
+  },
+  "nba-2026-12-03": {
+    "2613": {
+      "count": 1,
+      "baseline": 8.22,
+      "score_version": 2
+    },
+    "4738": {
+      "count": 1,
+      "baseline": 9.81,
+      "score_version": 2
+    },
+    "2139": {
+      "count": 1,
+      "baseline": 6.7,
+      "score_version": 2
+    },
+    "4882": {
+      "count": 1,
+      "baseline": 6.98,
+      "score_version": 2
+    },
+    "2053": {
+      "count": 1,
+      "baseline": 8.56,
+      "score_version": 2
+    },
+    "2620": {
+      "count": 1,
+      "baseline": 6.72,
+      "score_version": 2
+    }
+  },
+  "nfl-2026-13": {}
 }
