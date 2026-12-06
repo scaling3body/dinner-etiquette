@@ -5207,7 +5207,113 @@
       "score_version": 2
     }
   },
-  "nfl-2026-13": {},
+  "nfl-2026-13": {
+    "8134": {
+      "count": 1,
+      "baseline": 12.7,
+      "score_version": 2
+    },
+    "13421": {
+      "count": 1,
+      "baseline": 12.1,
+      "score_version": 2
+    },
+    "11620": {
+      "count": 1,
+      "baseline": 24.9,
+      "score_version": 2
+    },
+    "8259": {
+      "count": 1,
+      "baseline": 15.0,
+      "score_version": 2
+    },
+    "12524": {
+      "count": 1,
+      "baseline": 21.86,
+      "score_version": 2
+    },
+    "7564": {
+      "count": 1,
+      "baseline": 17.2,
+      "score_version": 2
+    },
+    "12522": {
+      "count": 1,
+      "baseline": 26.1,
+      "score_version": 2
+    },
+    "CLE": {
+      "count": 1,
+      "baseline": 13.0,
+      "score_version": 2
+    },
+    "4866": {
+      "count": 1,
+      "baseline": 20.5,
+      "score_version": 2
+    },
+    "13279": {
+      "count": 1,
+      "baseline": 24.7,
+      "score_version": 2
+    },
+    "11292": {
+      "count": 1,
+      "baseline": 17.64,
+      "score_version": 2
+    },
+    "1479": {
+      "count": 1,
+      "baseline": 15.9,
+      "score_version": 2
+    },
+    "13545": {
+      "count": 1,
+      "baseline": 18.0,
+      "score_version": 2
+    },
+    "8183": {
+      "count": 1,
+      "baseline": 29.32,
+      "score_version": 2
+    },
+    "12492": {
+      "count": 1,
+      "baseline": 16.0,
+      "score_version": 2
+    },
+    "7543": {
+      "count": 1,
+      "baseline": 12.4,
+      "score_version": 2
+    },
+    "PHI": {
+      "count": 1,
+      "baseline": 13.0,
+      "score_version": 2
+    },
+    "6794": {
+      "count": 1,
+      "baseline": 21.0,
+      "score_version": 2
+    },
+    "CHI": {
+      "count": 1,
+      "baseline": 12.0,
+      "score_version": 2
+    },
+    "13298": {
+      "count": 1,
+      "baseline": 14.4,
+      "score_version": 2
+    },
+    "12501": {
+      "count": 1,
+      "baseline": 19.6,
+      "score_version": 2
+    }
+  },
   "nba-2026-12-04": {
     "1511": {
       "count": 1,
@@ -5244,6 +5350,13 @@
     "1830": {
       "count": 1,
       "baseline": 9.12,
+      "score_version": 2
+    }
+  },
+  "nba-2026-12-06": {
+    "2719": {
+      "count": 1,
+      "baseline": 9.82,
       "score_version": 2
     }
   }
