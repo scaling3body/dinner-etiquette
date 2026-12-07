@@ -5279,8 +5279,8 @@
       "score_version": 2
     },
     "12492": {
-      "count": 1,
-      "baseline": 16.0,
+      "count": 2,
+      "baseline": 23.5,
       "score_version": 2
     },
     "7543": {
@@ -5294,8 +5294,8 @@
       "score_version": 2
     },
     "6794": {
-      "count": 1,
-      "baseline": 21.0,
+      "count": 2,
+      "baseline": 27.9,
       "score_version": 2
     },
     "CHI": {
@@ -5311,6 +5311,71 @@
     "12501": {
       "count": 1,
       "baseline": 19.6,
+      "score_version": 2
+    },
+    "10955": {
+      "count": 1,
+      "baseline": 16.0,
+      "score_version": 2
+    },
+    "1166": {
+      "count": 1,
+      "baseline": 22.68,
+      "score_version": 2
+    },
+    "9228": {
+      "count": 1,
+      "baseline": 20.2,
+      "score_version": 2
+    },
+    "8132": {
+      "count": 1,
+      "baseline": 20.8,
+      "score_version": 2
+    },
+    "12489": {
+      "count": 1,
+      "baseline": 12.6,
+      "score_version": 2
+    },
+    "11648": {
+      "count": 1,
+      "baseline": 22.36,
+      "score_version": 2
+    },
+    "11792": {
+      "count": 1,
+      "baseline": 14.0,
+      "score_version": 2
+    },
+    "12526": {
+      "count": 1,
+      "baseline": 17.4,
+      "score_version": 2
+    },
+    "3678": {
+      "count": 1,
+      "baseline": 14.0,
+      "score_version": 2
+    },
+    "13297": {
+      "count": 1,
+      "baseline": 23.4,
+      "score_version": 2
+    },
+    "4199": {
+      "count": 1,
+      "baseline": 14.8,
+      "score_version": 2
+    },
+    "12713": {
+      "count": 1,
+      "baseline": 17.0,
+      "score_version": 2
+    },
+    "4972": {
+      "count": 1,
+      "baseline": 15.34,
       "score_version": 2
     }
   },
@@ -5357,6 +5422,31 @@
     "2719": {
       "count": 1,
       "baseline": 9.82,
+      "score_version": 2
+    },
+    "4739": {
+      "count": 1,
+      "baseline": 6.29,
+      "score_version": 2
+    },
+    "2280": {
+      "count": 1,
+      "baseline": 8.32,
+      "score_version": 2
+    },
+    "2724": {
+      "count": 1,
+      "baseline": 7.44,
+      "score_version": 2
+    },
+    "2713": {
+      "count": 1,
+      "baseline": 8.08,
+      "score_version": 2
+    },
+    "2454": {
+      "count": 1,
+      "baseline": 6.13,
       "score_version": 2
     }
   }
