@@ -5377,6 +5377,31 @@
       "count": 1,
       "baseline": 15.34,
       "score_version": 2
+    },
+    "6786": {
+      "count": 1,
+      "baseline": 15.9,
+      "score_version": 2
+    },
+    "SEA": {
+      "count": 1,
+      "baseline": 12.0,
+      "score_version": 2
+    },
+    "11603": {
+      "count": 1,
+      "baseline": 15.6,
+      "score_version": 2
+    },
+    "2747": {
+      "count": 1,
+      "baseline": 13.0,
+      "score_version": 2
+    },
+    "9753": {
+      "count": 1,
+      "baseline": 24.5,
+      "score_version": 2
     }
   },
   "nba-2026-12-04": {
@@ -5462,6 +5487,33 @@
     "2456": {
       "count": 1,
       "baseline": 6.21,
+      "score_version": 2
+    }
+  },
+  "nba-2026-12-07": {
+    "1085": {
+      "count": 1,
+      "baseline": 6.34,
+      "score_version": 2
+    },
+    "2036": {
+      "count": 1,
+      "baseline": 7.9,
+      "score_version": 2
+    },
+    "2161": {
+      "count": 1,
+      "baseline": 10.29,
+      "score_version": 2
+    },
+    "2480": {
+      "count": 1,
+      "baseline": 10.52,
+      "score_version": 2
+    },
+    "4743": {
+      "count": 1,
+      "baseline": 8.33,
       "score_version": 2
     }
   }
