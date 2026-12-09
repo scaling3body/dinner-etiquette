@@ -1,28 +1,28 @@
 {
   "sleeper_nfl": {
     "consecutive_failures": 0,
-    "last_success": "2026-12-08T15:59:50.207692+00:00",
+    "last_success": "2026-12-09T01:44:04.270560+00:00",
     "last_failure": "2026-10-22T04:33:58.422499+00:00",
     "notified": false,
     "circuit_open_until": null
   },
   "sleeper_nba": {
     "consecutive_failures": 0,
-    "last_success": "2026-12-08T04:47:11.729732+00:00",
+    "last_success": "2026-12-09T01:44:03.952009+00:00",
     "last_failure": "2026-10-22T04:30:50.880637+00:00",
     "notified": false,
     "circuit_open_until": null
   },
   "telegram": {
     "consecutive_failures": 0,
-    "last_success": "2026-12-08T04:47:13.188935+00:00",
+    "last_success": "2026-12-09T01:44:06.354957+00:00",
     "last_failure": null,
     "notified": false,
     "circuit_open_until": null
   },
   "scoreboard": {
     "consecutive_failures": 0,
-    "last_success": "2026-12-08T15:59:49.713126+00:00",
+    "last_success": "2026-12-09T01:44:03.951954+00:00",
     "last_failure": null,
     "notified": false,
     "circuit_open_until": null

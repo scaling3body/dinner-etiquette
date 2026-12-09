@@ -77795,6 +77795,113 @@
       "message_ids": [
         623
       ]
+    },
+    "57b12293223a19dce64df97c": {
+      "send": true,
+      "text": "⏱ Delayed alert · game date 2026-12-08\n🏀 OPPORTUNITY: Neemias Queta (BOS)\nMinutes opportunity: 19.8 minutes played; pace 33 vs 23 projected. Pace is an estimate.\nQ3 · 6:55",
+      "addable": false,
+      "player_id": null,
+      "player_name": "Neemias Queta",
+      "sport": "nba",
+      "alert_key": "nba-2026-12-08",
+      "sleeper_player_id": "2302",
+      "kind": "opportunity",
+      "count": 1,
+      "baseline": null,
+      "event_id": "nba-2026-12-08|2302|opportunity|1",
+      "history": {
+        "sport": "nba",
+        "player_name": "Neemias Queta",
+        "player_id": "2302",
+        "message": "⏱ Delayed alert · game date 2026-12-08\n🏀 OPPORTUNITY: Neemias Queta (BOS)\nMinutes opportunity: 19.8 minutes played; pace 33 vs 23 projected. Pace is an estimate.\nQ3 · 6:55",
+        "kind": "opportunity",
+        "level": 1,
+        "game_date": "2026-12-08",
+        "game_id": "1435156760204685312",
+        "game_label": "ATL vs BOS",
+        "game_status": "Q3 · 6:55",
+        "score": -0.15,
+        "actual_stats": {
+          "q2_sp": 435.0,
+          "reb": 6.0,
+          "plus_minus": -8.0,
+          "min": 19.8,
+          "blk_stl": 1.0,
+          "fga": 3.0,
+          "h1_reb": 6.0,
+          "oreb": 1.0,
+          "pts": 8.0,
+          "q1_reb": 4.0,
+          "tpa": 1.0,
+          "dreb": 5.0,
+          "q3_ast": 2.0,
+          "fgm": 3.0,
+          "pts_std": 13.5,
+          "pts_reb": 14.0,
+          "q2_pts": 3.0,
+          "ftmi": 1.0,
+          "q1_sp": 463.0,
+          "reb_ast": 8.0,
+          "fta": 2.0,
+          "to": 1.0,
+          "ast": 2.0,
+          "q3_sp": 290.0,
+          "blk": 1.0,
+          "h2_sp": 290.0,
+          "pf": 2.0,
+          "h1_sp": 898.0,
+          "q1_pts": 5.0,
+          "h2_ast": 2.0,
+          "sp": 1188.0,
+          "h1_pts": 8.0,
+          "tpm": 1.0,
+          "q2_reb": 2.0,
+          "pts_reb_ast": 16.0,
+          "pts_std_dfs": 20.2,
+          "pts_ast": 10.0,
+          "ftm": 1.0,
+          "fg3m": 1.0,
+          "fgp": 1.0,
+          "ftp": 0.5
+        },
+        "projected_stats": {
+          "ast": 1.72,
+          "blk": 1.22,
+          "dd": 0.19,
+          "dreb": 4.57,
+          "fga": 6.21,
+          "fgm": 3.94,
+          "fgmi": 2.26,
+          "fta": 2.76,
+          "ftm": 1.78,
+          "ftmi": 0.98,
+          "gp": 1.0,
+          "pts": 9.86,
+          "reb": 7.14,
+          "sp": 1373.82,
+          "stl": 0.5,
+          "td": 0.0,
+          "to": 1.84,
+          "tpa": 0.33,
+          "tpm": 0.19,
+          "tpmi": 0.14,
+          "min": 22.897,
+          "fg3m": 0.19,
+          "fgp": 0.6344605475040258,
+          "ftp": 0.6449275362318841
+        },
+        "projection_pct": null,
+        "delayed": true,
+        "availability": null
+      },
+      "created_at": "2026-12-09T01:44:04.932345+00:00",
+      "message_refs": [
+        "6e644e66415f65d0"
+      ],
+      "delivered_at": "2026-12-09T01:44:05.923135+00:00",
+      "message_ids": [
+        625
+      ]
     }
   },
   "messages": {
@@ -79331,6 +79438,15 @@
       "attempts": 1,
       "message_id": 623,
       "sent_at": "2026-12-08T04:47:13.096249+00:00"
+    },
+    "6e644e66415f65d0": {
+      "items": [
+        "57b12293223a19dce64df97c"
+      ],
+      "text": "⏱ Delayed alert · game date 2026-12-08\n🏀 OPPORTUNITY: Neemias Queta (BOS)\nMinutes opportunity: 19.8 minutes played; pace 33 vs 23 projected. Pace is an estimate.\nQ3 · 6:55",
+      "attempts": 1,
+      "message_id": 625,
+      "sent_at": "2026-12-09T01:44:05.923135+00:00"
     }
   }
 }
