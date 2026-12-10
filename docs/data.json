@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T13:41:14.915159+00:00",
+  "last_updated": "2026-12-10T06:04:41.565877+00:00",
   "recent_alerts": [
     {
       "sport": "nba",
@@ -18547,13 +18547,13 @@
     },
     "sleeper_nba_catchup": {
       "consecutive_failures": 0,
-      "last_success": "2026-12-09T13:41:12.372041+00:00",
+      "last_success": "2026-12-10T06:04:40.656838+00:00",
       "last_failure": null,
       "circuit_open": false
     },
     "scoreboard": {
       "consecutive_failures": 0,
-      "last_success": "2026-12-09T13:41:12.763561+00:00",
+      "last_success": "2026-12-10T06:04:41.145692+00:00",
       "last_failure": null,
       "circuit_open": false
     },
@@ -18567,22 +18567,21 @@
   "health_failure_threshold": 6,
   "stale_after_minutes": 15,
   "runtime": {
-    "last_started": "2026-12-09T13:41:10.455085+00:00",
+    "last_started": "2026-12-10T06:04:38.870132+00:00",
     "sports": {
       "nba": {
         "sport": "nba",
         "day": "2026-12-09",
         "status": "idle",
-        "checked_at": "2026-12-09T13:41:12.763587+00:00",
+        "checked_at": "2026-12-10T06:04:41.145736+00:00",
         "matched": 0
       },
       "nfl": {
         "sport": "nfl",
-        "day": "2026-12-09",
-        "status": "checked",
-        "checked_at": "2026-12-09T13:41:12.957677+00:00",
-        "matched": 2091,
-        "week": 13
+        "day": "2026-12-10",
+        "status": "idle",
+        "checked_at": "2026-12-10T06:04:41.318807+00:00",
+        "matched": 0
       }
     },
     "games": [
@@ -18604,7 +18603,7 @@
         "remaining_seconds": 0.0,
         "detail": "Final",
         "source": "ESPN",
-        "fetched_at": "2026-12-09T13:41:12.371956+00:00",
+        "fetched_at": "2026-12-10T06:04:40.656749+00:00",
         "sport": "nba"
       },
       {
@@ -18625,28 +18624,28 @@
         "remaining_seconds": 0.0,
         "detail": "Final",
         "source": "ESPN",
-        "fetched_at": "2026-12-09T13:41:12.371976+00:00",
+        "fetched_at": "2026-12-10T06:04:40.656772+00:00",
         "sport": "nba"
       },
       {
-        "id": "401873108",
-        "date": "2026-12-07",
+        "id": "401873109",
+        "date": "2026-12-10",
         "teams": [
-          "SEA",
-          "DAL"
+          "NE",
+          "MIN"
         ],
-        "week": 13,
+        "week": 14,
         "season": 2026,
         "season_type": "regular",
-        "matchup": "SEA vs DAL",
-        "state": "post",
-        "final": true,
-        "period": 4,
+        "matchup": "NE vs MIN",
+        "state": "pre",
+        "final": false,
+        "period": 0,
         "clock": "0:00",
         "remaining_seconds": 0.0,
-        "detail": "Final",
+        "detail": "12/10 - 8:15 PM EST",
         "source": "ESPN",
-        "fetched_at": "2026-12-09T13:41:12.889288+00:00",
+        "fetched_at": "2026-12-10T06:04:41.221408+00:00",
         "sport": "nfl"
       }
     ],
@@ -18712,18 +18711,18 @@
         "complete": true
       },
       "2026-12-08": {
-        "checked_at": "2026-12-09T13:41:12.372080+00:00",
+        "checked_at": "2026-12-10T06:04:40.656870+00:00",
         "final_seen_at": "2026-12-09T13:41:12.372078+00:00",
-        "complete": false
+        "complete": true
       }
     },
-    "last_completed": "2026-12-09T13:41:14.790848+00:00",
+    "last_completed": "2026-12-10T06:04:41.450231+00:00",
     "checks": [
       {
         "sport": "nba",
         "day": "2026-12-08",
         "status": "checked",
-        "checked_at": "2026-12-09T13:41:12.372046+00:00",
+        "checked_at": "2026-12-10T06:04:40.656843+00:00",
         "projections": 44,
         "stats": 46,
         "matched": 39,
@@ -18733,16 +18732,15 @@
         "sport": "nba",
         "day": "2026-12-09",
         "status": "idle",
-        "checked_at": "2026-12-09T13:41:12.763587+00:00",
+        "checked_at": "2026-12-10T06:04:41.145736+00:00",
         "matched": 0
       },
       {
         "sport": "nfl",
-        "day": "2026-12-09",
-        "status": "checked",
-        "checked_at": "2026-12-09T13:41:12.957677+00:00",
-        "matched": 2091,
-        "week": 13
+        "day": "2026-12-10",
+        "status": "idle",
+        "checked_at": "2026-12-10T06:04:41.318807+00:00",
+        "matched": 0
       }
     ]
   },
