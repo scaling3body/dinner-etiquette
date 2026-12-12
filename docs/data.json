@@ -1,6 +1,105 @@
 {
-  "last_updated": "2026-12-11T07:54:46.784410+00:00",
+  "last_updated": "2026-12-12T08:00:10.072282+00:00",
   "recent_alerts": [
+    {
+      "sport": "nba",
+      "player_name": "Baylor Scheierman",
+      "player_id": "2721",
+      "message": "⏱ Delayed alert · game date 2026-12-11\n🏀 🔥 BREAKOUT: Baylor Scheierman (BOS) went 14.0pt/10.0reb/2.0ast, 1.0stl/1.0blk [Final] (combined z-score 10.2 vs. projections).\nActual/projected: PTS 14/4.79 · REB 10/3 · AST 2/1.16 · STL 1/0.58 · BLK 1/0.08 · 3PM 4/0.95 · TO 0/0.66\nMinutes: 28.12/16.147 projected\nFG: 45.5% (5/11) vs 42.3% projected\nFT: no attempts (projected 89.4%)\nDrivers: 3PM (+3.0), REB (+2.6), BLK (+1.2)",
+      "kind": "breakout",
+      "level": 1,
+      "game_date": "2026-12-11",
+      "game_id": "1436274171289038848",
+      "game_label": "BOS vs SAS",
+      "game_status": "Final",
+      "score": 10.2,
+      "actual_stats": {
+        "q2_sp": 451.0,
+        "reb": 10.0,
+        "plus_minus": 0.0,
+        "min": 28.12,
+        "blk_stl": 2.0,
+        "fga": 11.0,
+        "h1_reb": 3.0,
+        "oreb": 5.0,
+        "h2_reb": 7.0,
+        "fgmi": 6.0,
+        "pts": 14.0,
+        "q1_reb": 1.0,
+        "h2_pts": 3.0,
+        "tpa": 7.0,
+        "h1_ast": 1.0,
+        "q3_reb": 3.0,
+        "dreb": 5.0,
+        "q3_ast": 1.0,
+        "fgm": 5.0,
+        "pts_std": 26.0,
+        "pts_reb": 24.0,
+        "q2_pts": 3.0,
+        "dd": 1.0,
+        "stl": 1.0,
+        "q1_sp": 439.0,
+        "reb_ast": 12.0,
+        "ast": 2.0,
+        "q3_sp": 450.0,
+        "blk": 1.0,
+        "h2_sp": 797.0,
+        "pf": 3.0,
+        "h1_sp": 890.0,
+        "q1_pts": 8.0,
+        "q4_sp": 347.0,
+        "h2_ast": 1.0,
+        "sp": 1687.0,
+        "q4_reb": 4.0,
+        "h1_pts": 11.0,
+        "tpm": 4.0,
+        "q2_ast": 1.0,
+        "q2_reb": 2.0,
+        "q3_pts": 3.0,
+        "pts_reb_ast": 26.0,
+        "pts_std_dfs": 35.0,
+        "tpmi": 3.0,
+        "pts_ast": 16.0,
+        "fg3m": 4.0,
+        "fgp": 0.45454545454545453,
+        "ftp": 0.0
+      },
+      "projected_stats": {
+        "ast": 1.16,
+        "blk": 0.08,
+        "dd": 0.01,
+        "dreb": 2.09,
+        "fga": 4.04,
+        "fgm": 1.71,
+        "fgmi": 2.33,
+        "fta": 0.47,
+        "ftm": 0.42,
+        "ftmi": 0.05,
+        "gp": 1.0,
+        "pts": 4.79,
+        "reb": 3.0,
+        "sp": 968.82,
+        "stl": 0.58,
+        "to": 0.66,
+        "tpa": 2.51,
+        "tpm": 0.95,
+        "tpmi": 1.56,
+        "min": 16.147000000000002,
+        "fg3m": 0.95,
+        "fgp": 0.42326732673267325,
+        "ftp": 0.8936170212765958
+      },
+      "projection_pct": null,
+      "delayed": true,
+      "availability": null,
+      "event_id": "a662b440ab30d5e3a92fb46a",
+      "timestamp": "2026-12-12T08:00:09.701436+00:00",
+      "detected_at": "2026-12-12T08:00:08.936502+00:00",
+      "notified": true,
+      "message_ids": [
+        633
+      ]
+    },
     {
       "sport": "nfl",
       "player_name": "Andy Borregales",
@@ -18722,106 +18821,37 @@
       "message_ids": [
         594
       ]
-    },
-    {
-      "sport": "nfl",
-      "player_name": "Ka'imi Fairbairn",
-      "player_id": "3451",
-      "message": "⏱ Delayed alert · game date 2026-11-29\n🏈 BREAKOUT: Ka'imi Fairbairn (HOU) scored 18.0 pts [Final] vs a projection of 9.44 (190.7% of projection).",
-      "kind": "breakout",
-      "level": 1,
-      "game_date": "2026-11-29",
-      "game_id": "401873085",
-      "game_label": "HOU vs BAL",
-      "game_status": "Final",
-      "score": 18.0,
-      "actual_stats": {
-        "fga": 5.0,
-        "fgm": 4.0,
-        "fgm_30_39": 1.0,
-        "fgm_40_49": 2.0,
-        "fgm_50_59": 1.0,
-        "fgm_50p": 1.0,
-        "fgm_lng": 57.0,
-        "fgm_pct": 80.0,
-        "fgm_yds": 171.0,
-        "fgm_yds_over_30": 51.0,
-        "fgmiss": 1.0,
-        "fgmiss_40_49": 1.0,
-        "gms_active": 1.0,
-        "gp": 1.0,
-        "kick_pts": 14.0,
-        "pos_rank_half_ppr": 999.0,
-        "pos_rank_ppr": 999.0,
-        "pos_rank_std": 999.0,
-        "pts_half_ppr": 17.0,
-        "pts_ppr": 17.0,
-        "pts_std": 17.0,
-        "xpa": 2.0,
-        "xpm": 2.0
-      },
-      "projected_stats": {
-        "adp_dd_ppr": 999.0,
-        "fga": 2.55,
-        "fgm": 2.22,
-        "fgm_20_29": 0.39,
-        "fgm_30_39": 0.5,
-        "fgm_40_49": 0.55,
-        "fgm_50p": 0.39,
-        "fgm_yds": 77.25,
-        "fgmiss_30_39": 0.04,
-        "fgmiss_40_49": 0.04,
-        "fgmiss_50p": 0.13,
-        "gp": 1.0,
-        "pos_adp_dd_ppr": 999.0,
-        "pts_half_ppr": 9.37,
-        "pts_ppr": 9.37,
-        "pts_std": 9.37,
-        "xpa": 2.69,
-        "xpm": 2.62,
-        "xpmiss": 0.07
-      },
-      "projection_pct": 190.7,
-      "delayed": true,
-      "availability": null,
-      "event_id": "3d48d1e206ea424d38a34ca8",
-      "timestamp": "2026-11-29T22:27:40.674872+00:00",
-      "detected_at": "2026-11-29T22:27:39.719056+00:00",
-      "notified": true,
-      "message_ids": [
-        594
-      ]
     }
   ],
   "pending_suggestions": [],
   "health": {
     "sleeper_nfl": {
       "consecutive_failures": 0,
-      "last_success": "2026-12-11T07:54:44.609889+00:00",
+      "last_success": "2026-12-12T08:00:08.900126+00:00",
       "last_failure": "2026-10-22T04:33:58.422499+00:00",
       "circuit_open": false
     },
     "sleeper_nba": {
       "consecutive_failures": 0,
-      "last_success": "2026-12-11T07:54:44.476930+00:00",
+      "last_success": "2026-12-12T08:00:08.589427+00:00",
       "last_failure": "2026-10-22T04:30:50.880637+00:00",
       "circuit_open": false
     },
     "sleeper_nba_catchup": {
       "consecutive_failures": 0,
-      "last_success": "2026-12-10T06:04:40.656838+00:00",
+      "last_success": "2026-12-12T08:00:08.053491+00:00",
       "last_failure": null,
       "circuit_open": false
     },
     "scoreboard": {
       "consecutive_failures": 0,
-      "last_success": "2026-12-11T07:54:44.476883+00:00",
+      "last_success": "2026-12-12T08:00:08.589411+00:00",
       "last_failure": null,
       "circuit_open": false
     },
     "telegram": {
       "consecutive_failures": 0,
-      "last_success": "2026-12-11T07:54:46.508346+00:00",
+      "last_success": "2026-12-12T08:00:09.794922+00:00",
       "last_failure": null,
       "circuit_open": false
     }
@@ -18829,23 +18859,23 @@
   "health_failure_threshold": 6,
   "stale_after_minutes": 15,
   "runtime": {
-    "last_started": "2026-12-11T07:54:41.866143+00:00",
+    "last_started": "2026-12-12T08:00:04.266333+00:00",
     "sports": {
       "nba": {
         "sport": "nba",
-        "day": "2026-12-10",
+        "day": "2026-12-11",
         "status": "checked",
-        "checked_at": "2026-12-11T07:54:44.476937+00:00",
-        "projections": 271,
-        "stats": 312,
-        "matched": 253,
-        "data_updated_at": "2026-12-11T07:20:46.157000+00:00"
+        "checked_at": "2026-12-12T08:00:08.589438+00:00",
+        "projections": 21,
+        "stats": 24,
+        "matched": 19,
+        "data_updated_at": "2026-12-12T07:20:48.636000+00:00"
       },
       "nfl": {
         "sport": "nfl",
-        "day": "2026-12-11",
+        "day": "2026-12-12",
         "status": "checked",
-        "checked_at": "2026-12-11T07:54:44.610144+00:00",
+        "checked_at": "2026-12-12T08:00:08.900432+00:00",
         "matched": 148,
         "week": 14
       }
@@ -18869,7 +18899,7 @@
         "remaining_seconds": 720.0,
         "detail": "Final",
         "source": "ESPN",
-        "fetched_at": "2026-12-11T07:54:44.476550+00:00",
+        "fetched_at": "2026-12-12T08:00:08.053032+00:00",
         "sport": "nba"
       },
       {
@@ -18890,7 +18920,7 @@
         "remaining_seconds": 720.0,
         "detail": "Final",
         "source": "ESPN",
-        "fetched_at": "2026-12-11T07:54:44.476568+00:00",
+        "fetched_at": "2026-12-12T08:00:08.053058+00:00",
         "sport": "nba"
       },
       {
@@ -18911,7 +18941,7 @@
         "remaining_seconds": 720.0,
         "detail": "Final",
         "source": "ESPN",
-        "fetched_at": "2026-12-11T07:54:44.476576+00:00",
+        "fetched_at": "2026-12-12T08:00:08.053069+00:00",
         "sport": "nba"
       },
       {
@@ -18932,7 +18962,7 @@
         "remaining_seconds": 720.0,
         "detail": "Final",
         "source": "ESPN",
-        "fetched_at": "2026-12-11T07:54:44.476590+00:00",
+        "fetched_at": "2026-12-12T08:00:08.053085+00:00",
         "sport": "nba"
       },
       {
@@ -18953,7 +18983,7 @@
         "remaining_seconds": 300.0,
         "detail": "Final/OT",
         "source": "ESPN",
-        "fetched_at": "2026-12-11T07:54:44.476599+00:00",
+        "fetched_at": "2026-12-12T08:00:08.053092+00:00",
         "sport": "nba"
       },
       {
@@ -18974,7 +19004,7 @@
         "remaining_seconds": 720.0,
         "detail": "Final",
         "source": "ESPN",
-        "fetched_at": "2026-12-11T07:54:44.476604+00:00",
+        "fetched_at": "2026-12-12T08:00:08.053097+00:00",
         "sport": "nba"
       },
       {
@@ -18995,7 +19025,7 @@
         "remaining_seconds": 720.0,
         "detail": "Final",
         "source": "ESPN",
-        "fetched_at": "2026-12-11T07:54:44.476609+00:00",
+        "fetched_at": "2026-12-12T08:00:08.053102+00:00",
         "sport": "nba"
       },
       {
@@ -19016,7 +19046,7 @@
         "remaining_seconds": 720.0,
         "detail": "Final",
         "source": "ESPN",
-        "fetched_at": "2026-12-11T07:54:44.476613+00:00",
+        "fetched_at": "2026-12-12T08:00:08.053106+00:00",
         "sport": "nba"
       },
       {
@@ -19037,7 +19067,7 @@
         "remaining_seconds": 720.0,
         "detail": "Final",
         "source": "ESPN",
-        "fetched_at": "2026-12-11T07:54:44.476617+00:00",
+        "fetched_at": "2026-12-12T08:00:08.053109+00:00",
         "sport": "nba"
       },
       {
@@ -19058,7 +19088,7 @@
         "remaining_seconds": 720.0,
         "detail": "Final",
         "source": "ESPN",
-        "fetched_at": "2026-12-11T07:54:44.476621+00:00",
+        "fetched_at": "2026-12-12T08:00:08.053114+00:00",
         "sport": "nba"
       },
       {
@@ -19079,7 +19109,7 @@
         "remaining_seconds": 720.0,
         "detail": "Final",
         "source": "ESPN",
-        "fetched_at": "2026-12-11T07:54:44.476626+00:00",
+        "fetched_at": "2026-12-12T08:00:08.053118+00:00",
         "sport": "nba"
       },
       {
@@ -19100,7 +19130,7 @@
         "remaining_seconds": 720.0,
         "detail": "Final",
         "source": "ESPN",
-        "fetched_at": "2026-12-11T07:54:44.476629+00:00",
+        "fetched_at": "2026-12-12T08:00:08.053124+00:00",
         "sport": "nba"
       },
       {
@@ -19121,7 +19151,28 @@
         "remaining_seconds": 720.0,
         "detail": "Final",
         "source": "ESPN",
-        "fetched_at": "2026-12-11T07:54:44.476633+00:00",
+        "fetched_at": "2026-12-12T08:00:08.053127+00:00",
+        "sport": "nba"
+      },
+      {
+        "id": "401909456",
+        "date": "2026-12-11",
+        "teams": [
+          "BOS",
+          "SAS"
+        ],
+        "week": null,
+        "season": 2027,
+        "season_type": "regular",
+        "matchup": "BOS vs SAS",
+        "state": "post",
+        "final": true,
+        "period": 4,
+        "clock": "0.0",
+        "remaining_seconds": 0.0,
+        "detail": "Final",
+        "source": "ESPN",
+        "fetched_at": "2026-12-12T08:00:08.589355+00:00",
         "sport": "nba"
       },
       {
@@ -19142,7 +19193,7 @@
         "remaining_seconds": 0.0,
         "detail": "Final",
         "source": "ESPN",
-        "fetched_at": "2026-12-11T07:54:44.560346+00:00",
+        "fetched_at": "2026-12-12T08:00:08.837206+00:00",
         "sport": "nfl"
       }
     ],
@@ -19208,35 +19259,50 @@
         "complete": true
       },
       "2026-12-10": {
-        "checked_at": "2026-12-11T07:54:44.477013+00:00",
+        "checked_at": "2026-12-12T08:00:08.053630+00:00",
         "final_seen_at": "2026-12-11T07:54:44.477012+00:00",
+        "complete": true
+      },
+      "2026-12-11": {
+        "checked_at": "2026-12-12T08:00:08.589475+00:00",
+        "final_seen_at": "2026-12-12T08:00:08.589473+00:00",
         "complete": false
       }
     },
-    "last_completed": "2026-12-11T07:54:46.602952+00:00",
+    "last_completed": "2026-12-12T08:00:09.891568+00:00",
     "checks": [
       {
         "sport": "nba",
         "day": "2026-12-09",
         "status": "idle",
-        "checked_at": "2026-12-11T07:54:44.155558+00:00",
+        "checked_at": "2026-12-12T08:00:07.524868+00:00",
         "matched": 0
       },
       {
         "sport": "nba",
         "day": "2026-12-10",
         "status": "checked",
-        "checked_at": "2026-12-11T07:54:44.476937+00:00",
+        "checked_at": "2026-12-12T08:00:08.053499+00:00",
         "projections": 271,
         "stats": 312,
         "matched": 253,
-        "data_updated_at": "2026-12-11T07:20:46.157000+00:00"
+        "data_updated_at": "2026-12-12T07:30:53.354000+00:00"
+      },
+      {
+        "sport": "nba",
+        "day": "2026-12-11",
+        "status": "checked",
+        "checked_at": "2026-12-12T08:00:08.589438+00:00",
+        "projections": 21,
+        "stats": 24,
+        "matched": 19,
+        "data_updated_at": "2026-12-12T07:20:48.636000+00:00"
       },
       {
         "sport": "nfl",
-        "day": "2026-12-11",
+        "day": "2026-12-12",
         "status": "checked",
-        "checked_at": "2026-12-11T07:54:44.610144+00:00",
+        "checked_at": "2026-12-12T08:00:08.900432+00:00",
         "matched": 148,
         "week": 14
       }
