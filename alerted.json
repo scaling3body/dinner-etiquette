@@ -5639,5 +5639,97 @@
       "baseline": 10.2,
       "score_version": 2
     }
+  },
+  "nba-2026-12-12": {
+    "1747": {
+      "count": 1,
+      "baseline": 7.11,
+      "score_version": 2
+    },
+    "2317": {
+      "count": 1,
+      "baseline": 13.06,
+      "score_version": 2
+    },
+    "4780": {
+      "count": 1,
+      "baseline": 8.82,
+      "score_version": 2
+    },
+    "4883": {
+      "count": 1,
+      "baseline": 6.33,
+      "score_version": 2
+    },
+    "2091": {
+      "count": 1,
+      "baseline": 8.24,
+      "score_version": 2
+    },
+    "1350": {
+      "count": 1,
+      "baseline": 6.5,
+      "score_version": 2
+    },
+    "1831": {
+      "count": 1,
+      "baseline": 6.98,
+      "score_version": 2
+    },
+    "2181": {
+      "count": 1,
+      "baseline": 8.37,
+      "score_version": 2
+    },
+    "2568": {
+      "count": 1,
+      "baseline": 8.05,
+      "score_version": 2
+    },
+    "2657": {
+      "count": 1,
+      "baseline": 9.84,
+      "score_version": 2
+    },
+    "4876": {
+      "count": 1,
+      "baseline": 7.9,
+      "score_version": 2
+    },
+    "1141": {
+      "count": 1,
+      "baseline": 6.99,
+      "score_version": 2
+    },
+    "1913": {
+      "count": 1,
+      "baseline": 6.78,
+      "score_version": 2
+    },
+    "2564": {
+      "count": 1,
+      "baseline": 7.06,
+      "score_version": 2
+    },
+    "4864": {
+      "count": 1,
+      "baseline": 9.67,
+      "score_version": 2
+    },
+    "1975": {
+      "count": 1,
+      "baseline": 7.73,
+      "score_version": 2
+    },
+    "2581": {
+      "count": 1,
+      "baseline": 9.35,
+      "score_version": 2
+    },
+    "2784": {
+      "count": 1,
+      "baseline": 6.81,
+      "score_version": 2
+    }
   }
 }
