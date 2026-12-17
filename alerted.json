@@ -6151,5 +6151,72 @@
       "score_version": 2
     }
   },
-  "nba-2026-12-15": {}
+  "nba-2026-12-15": {},
+  "nba-2026-12-16": {
+    "1887": {
+      "count": 1,
+      "baseline": 6.83,
+      "score_version": 2
+    },
+    "2119": {
+      "count": 1,
+      "baseline": 6.5,
+      "score_version": 2
+    },
+    "2302": {
+      "count": 1,
+      "baseline": 12.17,
+      "score_version": 2
+    },
+    "2771": {
+      "count": 1,
+      "baseline": 6.44,
+      "score_version": 2
+    },
+    "2233": {
+      "count": 1,
+      "baseline": 6.49,
+      "score_version": 2
+    },
+    "4764": {
+      "count": 1,
+      "baseline": 7.47,
+      "score_version": 2
+    },
+    "1604": {
+      "count": 1,
+      "baseline": 8.31,
+      "score_version": 2
+    },
+    "2139": {
+      "count": 1,
+      "baseline": 7.79,
+      "score_version": 2
+    },
+    "2617": {
+      "count": 1,
+      "baseline": 6.47,
+      "score_version": 2
+    },
+    "4885": {
+      "count": 1,
+      "baseline": 7.98,
+      "score_version": 2
+    },
+    "4760": {
+      "count": 1,
+      "baseline": 8.29,
+      "score_version": 2
+    },
+    "4776": {
+      "count": 1,
+      "baseline": 9.66,
+      "score_version": 2
+    },
+    "1240": {
+      "count": 1,
+      "baseline": 7.72,
+      "score_version": 2
+    }
+  }
 }
