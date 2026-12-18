@@ -6258,5 +6258,23 @@
       "baseline": 6.42,
       "score_version": 2
     }
-  }
+  },
+  "nba-2026-12-17": {
+    "2281": {
+      "count": 1,
+      "baseline": 6.7,
+      "score_version": 2
+    },
+    "4737": {
+      "count": 1,
+      "baseline": 6.8,
+      "score_version": 2
+    },
+    "2617": {
+      "count": 1,
+      "baseline": 9.65,
+      "score_version": 2
+    }
+  },
+  "nfl-2026-15": {}
 }
