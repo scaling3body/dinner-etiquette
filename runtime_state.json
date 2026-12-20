@@ -1,22 +1,22 @@
 {
-  "last_started": "2026-12-20T01:16:39.260751+00:00",
+  "last_started": "2026-12-20T06:28:47.051546+00:00",
   "sports": {
     "nba": {
       "sport": "nba",
       "day": "2026-12-19",
       "status": "checked",
-      "checked_at": "2026-12-20T01:16:41.580185+00:00",
-      "projections": 85,
-      "stats": 53,
-      "matched": 45,
-      "data_updated_at": "2026-12-20T01:16:35.769000+00:00"
+      "checked_at": "2026-12-20T06:28:48.920016+00:00",
+      "projections": 84,
+      "stats": 87,
+      "matched": 76,
+      "data_updated_at": "2026-12-20T04:54:40.451000+00:00"
     },
     "nfl": {
       "sport": "nfl",
-      "day": "2026-12-19",
+      "day": "2026-12-20",
       "status": "checked",
-      "checked_at": "2026-12-20T01:16:41.726497+00:00",
-      "matched": 304,
+      "checked_at": "2026-12-20T06:28:49.053977+00:00",
+      "matched": 450,
       "week": 15
     }
   },
@@ -32,14 +32,14 @@
       "season": 2027,
       "season_type": "regular",
       "matchup": "CHA vs POR",
-      "state": "in",
-      "final": false,
-      "period": 4,
-      "clock": "1:04",
-      "remaining_seconds": 64.0,
-      "detail": "1:04 - 4th",
+      "state": "post",
+      "final": true,
+      "period": 5,
+      "clock": "0.0",
+      "remaining_seconds": 0.0,
+      "detail": "Final/OT",
       "source": "ESPN",
-      "fetched_at": "2026-12-20T01:16:41.580072+00:00",
+      "fetched_at": "2026-12-20T06:28:48.919817+00:00",
       "sport": "nba"
     },
     {
@@ -53,14 +53,14 @@
       "season": 2027,
       "season_type": "regular",
       "matchup": "ATL vs ORL",
-      "state": "in",
-      "final": false,
-      "period": 2,
+      "state": "post",
+      "final": true,
+      "period": 4,
       "clock": "0.0",
       "remaining_seconds": 0.0,
-      "detail": "Halftime",
+      "detail": "Final",
       "source": "ESPN",
-      "fetched_at": "2026-12-20T01:16:41.580089+00:00",
+      "fetched_at": "2026-12-20T06:28:48.919842+00:00",
       "sport": "nba"
     },
     {
@@ -74,14 +74,14 @@
       "season": 2027,
       "season_type": "regular",
       "matchup": "DAL vs CHI",
-      "state": "in",
-      "final": false,
-      "period": 1,
-      "clock": "9:20",
-      "remaining_seconds": 560.0,
-      "detail": "9:20 - 1st",
+      "state": "post",
+      "final": true,
+      "period": 4,
+      "clock": "0.0",
+      "remaining_seconds": 0.0,
+      "detail": "Final",
       "source": "ESPN",
-      "fetched_at": "2026-12-20T01:16:41.580095+00:00",
+      "fetched_at": "2026-12-20T06:28:48.919850+00:00",
       "sport": "nba"
     },
     {
@@ -95,15 +95,267 @@
       "season": 2027,
       "season_type": "regular",
       "matchup": "DEN vs LAL",
+      "state": "post",
+      "final": true,
+      "period": 4,
+      "clock": "0.0",
+      "remaining_seconds": 0.0,
+      "detail": "Final",
+      "source": "ESPN",
+      "fetched_at": "2026-12-20T06:28:48.919856+00:00",
+      "sport": "nba"
+    },
+    {
+      "id": "401873133",
+      "date": "2026-12-20",
+      "teams": [
+        "GB",
+        "MIA"
+      ],
+      "week": 15,
+      "season": 2026,
+      "season_type": "regular",
+      "matchup": "GB vs MIA",
       "state": "pre",
       "final": false,
       "period": 0,
-      "clock": "0.0",
+      "clock": "0:00",
       "remaining_seconds": 0.0,
-      "detail": "12/19 - 9:00 PM EST",
+      "detail": "12/20 - 1:00 PM EST",
       "source": "ESPN",
-      "fetched_at": "2026-12-20T01:16:41.580100+00:00",
-      "sport": "nba"
+      "fetched_at": "2026-12-20T06:28:48.963697+00:00",
+      "sport": "nfl"
+    },
+    {
+      "id": "401873131",
+      "date": "2026-12-20",
+      "teams": [
+        "TEN",
+        "IND"
+      ],
+      "week": 15,
+      "season": 2026,
+      "season_type": "regular",
+      "matchup": "TEN vs IND",
+      "state": "pre",
+      "final": false,
+      "period": 0,
+      "clock": "0:00",
+      "remaining_seconds": 0.0,
+      "detail": "12/20 - 1:00 PM EST",
+      "source": "ESPN",
+      "fetched_at": "2026-12-20T06:28:48.963722+00:00",
+      "sport": "nfl"
+    },
+    {
+      "id": "401873130",
+      "date": "2026-12-20",
+      "teams": [
+        "NYG",
+        "CLE"
+      ],
+      "week": 15,
+      "season": 2026,
+      "season_type": "regular",
+      "matchup": "NYG vs CLE",
+      "state": "pre",
+      "final": false,
+      "period": 0,
+      "clock": "0:00",
+      "remaining_seconds": 0.0,
+      "detail": "12/20 - 1:00 PM EST",
+      "source": "ESPN",
+      "fetched_at": "2026-12-20T06:28:48.963730+00:00",
+      "sport": "nfl"
+    },
+    {
+      "id": "401873128",
+      "date": "2026-12-20",
+      "teams": [
+        "PIT",
+        "BAL"
+      ],
+      "week": 15,
+      "season": 2026,
+      "season_type": "regular",
+      "matchup": "PIT vs BAL",
+      "state": "pre",
+      "final": false,
+      "period": 0,
+      "clock": "0:00",
+      "remaining_seconds": 0.0,
+      "detail": "12/20 - 1:00 PM EST",
+      "source": "ESPN",
+      "fetched_at": "2026-12-20T06:28:48.963737+00:00",
+      "sport": "nfl"
+    },
+    {
+      "id": "401873134",
+      "date": "2026-12-20",
+      "teams": [
+        "TB",
+        "NOP"
+      ],
+      "week": 15,
+      "season": 2026,
+      "season_type": "regular",
+      "matchup": "TB vs NOP",
+      "state": "pre",
+      "final": false,
+      "period": 0,
+      "clock": "0:00",
+      "remaining_seconds": 0.0,
+      "detail": "12/20 - 1:00 PM EST",
+      "source": "ESPN",
+      "fetched_at": "2026-12-20T06:28:48.963742+00:00",
+      "sport": "nfl"
+    },
+    {
+      "id": "401873127",
+      "date": "2026-12-20",
+      "teams": [
+        "WAS",
+        "ATL"
+      ],
+      "week": 15,
+      "season": 2026,
+      "season_type": "regular",
+      "matchup": "WAS vs ATL",
+      "state": "pre",
+      "final": false,
+      "period": 0,
+      "clock": "0:00",
+      "remaining_seconds": 0.0,
+      "detail": "12/20 - 1:00 PM EST",
+      "source": "ESPN",
+      "fetched_at": "2026-12-20T06:28:48.963747+00:00",
+      "sport": "nfl"
+    },
+    {
+      "id": "401873129",
+      "date": "2026-12-20",
+      "teams": [
+        "CAR",
+        "CIN"
+      ],
+      "week": 15,
+      "season": 2026,
+      "season_type": "regular",
+      "matchup": "CAR vs CIN",
+      "state": "pre",
+      "final": false,
+      "period": 0,
+      "clock": "0:00",
+      "remaining_seconds": 0.0,
+      "detail": "12/20 - 1:00 PM EST",
+      "source": "ESPN",
+      "fetched_at": "2026-12-20T06:28:48.963751+00:00",
+      "sport": "nfl"
+    },
+    {
+      "id": "401873132",
+      "date": "2026-12-20",
+      "teams": [
+        "HOU",
+        "JAX"
+      ],
+      "week": 15,
+      "season": 2026,
+      "season_type": "regular",
+      "matchup": "HOU vs JAX",
+      "state": "pre",
+      "final": false,
+      "period": 0,
+      "clock": "0:00",
+      "remaining_seconds": 0.0,
+      "detail": "12/20 - 1:00 PM EST",
+      "source": "ESPN",
+      "fetched_at": "2026-12-20T06:28:48.963755+00:00",
+      "sport": "nfl"
+    },
+    {
+      "id": "401873135",
+      "date": "2026-12-20",
+      "teams": [
+        "ARI",
+        "NYJ"
+      ],
+      "week": 15,
+      "season": 2026,
+      "season_type": "regular",
+      "matchup": "ARI vs NYJ",
+      "state": "pre",
+      "final": false,
+      "period": 0,
+      "clock": "0:00",
+      "remaining_seconds": 0.0,
+      "detail": "12/20 - 4:05 PM EST",
+      "source": "ESPN",
+      "fetched_at": "2026-12-20T06:28:48.963759+00:00",
+      "sport": "nfl"
+    },
+    {
+      "id": "401873137",
+      "date": "2026-12-20",
+      "teams": [
+        "LV",
+        "DEN"
+      ],
+      "week": 15,
+      "season": 2026,
+      "season_type": "regular",
+      "matchup": "LV vs DEN",
+      "state": "pre",
+      "final": false,
+      "period": 0,
+      "clock": "0:00",
+      "remaining_seconds": 0.0,
+      "detail": "12/20 - 4:25 PM EST",
+      "source": "ESPN",
+      "fetched_at": "2026-12-20T06:28:48.963763+00:00",
+      "sport": "nfl"
+    },
+    {
+      "id": "401873136",
+      "date": "2026-12-20",
+      "teams": [
+        "LA",
+        "DAL"
+      ],
+      "week": 15,
+      "season": 2026,
+      "season_type": "regular",
+      "matchup": "LA vs DAL",
+      "state": "pre",
+      "final": false,
+      "period": 0,
+      "clock": "0:00",
+      "remaining_seconds": 0.0,
+      "detail": "12/20 - 4:25 PM EST",
+      "source": "ESPN",
+      "fetched_at": "2026-12-20T06:28:48.963767+00:00",
+      "sport": "nfl"
+    },
+    {
+      "id": "401873138",
+      "date": "2026-12-20",
+      "teams": [
+        "MIN",
+        "DET"
+      ],
+      "week": 15,
+      "season": 2026,
+      "season_type": "regular",
+      "matchup": "MIN vs DET",
+      "state": "pre",
+      "final": false,
+      "period": 0,
+      "clock": "0:00",
+      "remaining_seconds": 0.0,
+      "detail": "12/20 - 8:20 PM EST",
+      "source": "ESPN",
+      "fetched_at": "2026-12-20T06:28:48.963774+00:00",
+      "sport": "nfl"
     },
     {
       "id": "401873125",
@@ -123,7 +375,7 @@
       "remaining_seconds": 0.0,
       "detail": "Final",
       "source": "ESPN",
-      "fetched_at": "2026-12-20T01:16:41.614724+00:00",
+      "fetched_at": "2026-12-20T06:28:48.988335+00:00",
       "sport": "nfl"
     },
     {
@@ -137,27 +389,6 @@
       "season": 2026,
       "season_type": "regular",
       "matchup": "BUF vs CHI",
-      "state": "pre",
-      "final": false,
-      "period": 0,
-      "clock": "0:00",
-      "remaining_seconds": 0.0,
-      "detail": "12/19 - 8:20 PM EST",
-      "source": "ESPN",
-      "fetched_at": "2026-12-20T01:16:41.614740+00:00",
-      "sport": "nfl"
-    },
-    {
-      "id": "401873124",
-      "date": "2026-12-17",
-      "teams": [
-        "LAC",
-        "SF"
-      ],
-      "week": 15,
-      "season": 2026,
-      "season_type": "regular",
-      "matchup": "LAC vs SF",
       "state": "post",
       "final": true,
       "period": 4,
@@ -165,7 +396,7 @@
       "remaining_seconds": 0.0,
       "detail": "Final",
       "source": "ESPN",
-      "fetched_at": "2026-12-20T01:16:41.685375+00:00",
+      "fetched_at": "2026-12-20T06:28:48.988354+00:00",
       "sport": "nfl"
     }
   ],
@@ -236,29 +467,29 @@
       "complete": true
     },
     "2026-12-19": {
-      "checked_at": "2026-12-20T01:16:41.580212+00:00",
-      "final_seen_at": null,
+      "checked_at": "2026-12-20T06:28:48.920064+00:00",
+      "final_seen_at": "2026-12-20T06:28:48.920062+00:00",
       "complete": false
     }
   },
-  "last_completed": "2026-12-20T01:16:42.828169+00:00",
+  "last_completed": "2026-12-20T06:28:50.034106+00:00",
   "checks": [
     {
       "sport": "nba",
       "day": "2026-12-19",
       "status": "checked",
-      "checked_at": "2026-12-20T01:16:41.580185+00:00",
-      "projections": 85,
-      "stats": 53,
-      "matched": 45,
-      "data_updated_at": "2026-12-20T01:16:35.769000+00:00"
+      "checked_at": "2026-12-20T06:28:48.920016+00:00",
+      "projections": 84,
+      "stats": 87,
+      "matched": 76,
+      "data_updated_at": "2026-12-20T04:54:40.451000+00:00"
     },
     {
       "sport": "nfl",
-      "day": "2026-12-19",
+      "day": "2026-12-20",
       "status": "checked",
-      "checked_at": "2026-12-20T01:16:41.726497+00:00",
-      "matched": 304,
+      "checked_at": "2026-12-20T06:28:49.053977+00:00",
+      "matched": 450,
       "week": 15
     }
   ]
