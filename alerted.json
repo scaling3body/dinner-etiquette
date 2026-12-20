@@ -6286,6 +6286,21 @@
       "count": 1,
       "baseline": 22.44,
       "score_version": 2
+    },
+    "11557": {
+      "count": 1,
+      "baseline": 22.8,
+      "score_version": 2
+    },
+    "7525": {
+      "count": 1,
+      "baseline": 15.9,
+      "score_version": 2
+    },
+    "2747": {
+      "count": 1,
+      "baseline": 15.0,
+      "score_version": 2
     }
   },
   "nba-2026-12-18": {
@@ -6362,6 +6377,23 @@
     "2278": {
       "count": 1,
       "baseline": 8.98,
+      "score_version": 2
+    }
+  },
+  "nba-2026-12-19": {
+    "2036": {
+      "count": 1,
+      "baseline": 6.5,
+      "score_version": 2
+    },
+    "4777": {
+      "count": 1,
+      "baseline": 6.55,
+      "score_version": 2
+    },
+    "1998": {
+      "count": 1,
+      "baseline": 8.37,
       "score_version": 2
     }
   }
