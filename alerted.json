@@ -6326,6 +6326,26 @@
       "count": 1,
       "baseline": 31.54,
       "score_version": 2
+    },
+    "CLE": {
+      "count": 1,
+      "baseline": 13.0,
+      "score_version": 2
+    },
+    "JAX": {
+      "count": 1,
+      "baseline": 12.0,
+      "score_version": 2
+    },
+    "12499": {
+      "count": 1,
+      "baseline": 12.4,
+      "score_version": 2
+    },
+    "12526": {
+      "count": 1,
+      "baseline": 29.1,
+      "score_version": 2
     }
   },
   "nba-2026-12-18": {
