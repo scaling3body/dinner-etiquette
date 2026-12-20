@@ -6346,6 +6346,101 @@
       "count": 1,
       "baseline": 29.1,
       "score_version": 2
+    },
+    "11579": {
+      "count": 1,
+      "baseline": 19.3,
+      "score_version": 2
+    },
+    "8119": {
+      "count": 1,
+      "baseline": 14.0,
+      "score_version": 2
+    },
+    "829": {
+      "count": 1,
+      "baseline": 25.26,
+      "score_version": 2
+    },
+    "8147": {
+      "count": 1,
+      "baseline": 14.3,
+      "score_version": 2
+    },
+    "7564": {
+      "count": 1,
+      "baseline": 18.1,
+      "score_version": 2
+    },
+    "NYJ": {
+      "count": 1,
+      "baseline": 18.0,
+      "score_version": 2
+    },
+    "9506": {
+      "count": 1,
+      "baseline": 21.3,
+      "score_version": 2
+    },
+    "9228": {
+      "count": 1,
+      "baseline": 30.5,
+      "score_version": 2
+    },
+    "WAS": {
+      "count": 1,
+      "baseline": 12.0,
+      "score_version": 2
+    },
+    "12527": {
+      "count": 1,
+      "baseline": 17.4,
+      "score_version": 2
+    },
+    "11655": {
+      "count": 1,
+      "baseline": 12.1,
+      "score_version": 2
+    },
+    "11632": {
+      "count": 1,
+      "baseline": 15.4,
+      "score_version": 2
+    },
+    "NO": {
+      "count": 1,
+      "baseline": 12.0,
+      "score_version": 2
+    },
+    "11786": {
+      "count": 1,
+      "baseline": 12.0,
+      "score_version": 2
+    },
+    "13320": {
+      "count": 1,
+      "baseline": 14.1,
+      "score_version": 2
+    },
+    "12481": {
+      "count": 1,
+      "baseline": 18.2,
+      "score_version": 2
+    },
+    "NYG": {
+      "count": 1,
+      "baseline": 12.0,
+      "score_version": 2
+    },
+    "8144": {
+      "count": 1,
+      "baseline": 16.4,
+      "score_version": 2
+    },
+    "7594": {
+      "count": 1,
+      "baseline": 23.0,
+      "score_version": 2
     }
   },
   "nba-2026-12-18": {
@@ -6464,6 +6559,23 @@
     "4760": {
       "count": 1,
       "baseline": 7.71,
+      "score_version": 2
+    }
+  },
+  "nba-2026-12-20": {
+    "4744": {
+      "count": 1,
+      "baseline": 11.02,
+      "score_version": 2
+    },
+    "4755": {
+      "count": 1,
+      "baseline": 11.06,
+      "score_version": 2
+    },
+    "1272": {
+      "count": 1,
+      "baseline": 6.1,
       "score_version": 2
     }
   }
