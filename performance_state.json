@@ -59042,6 +59042,12 @@
         "score": 48.714479025710425,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-20",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:12601": [
@@ -83381,7 +83387,7 @@
       },
       {
         "date": "2026-12-20",
-        "score": 248.5,
+        "score": 248.50299401197606,
         "qualifies": true,
         "minutes": null
       }
@@ -97211,7 +97217,7 @@
       },
       {
         "date": "2026-12-20",
-        "score": 153.8,
+        "score": 153.7591859807801,
         "qualifies": true,
         "minutes": null
       }
@@ -101369,7 +101375,7 @@
       },
       {
         "date": "2026-12-20",
-        "score": 320.2,
+        "score": 320.15065913371,
         "qualifies": true,
         "minutes": null
       }
