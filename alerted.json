@@ -6486,6 +6486,21 @@
       "count": 1,
       "baseline": 13.9,
       "score_version": 2
+    },
+    "9221": {
+      "count": 1,
+      "baseline": 27.2,
+      "score_version": 2
+    },
+    "DET": {
+      "count": 1,
+      "baseline": 17.0,
+      "score_version": 2
+    },
+    "9756": {
+      "count": 1,
+      "baseline": 16.6,
+      "score_version": 2
     }
   },
   "nba-2026-12-18": {
@@ -6646,6 +6661,36 @@
     "2480": {
       "count": 1,
       "baseline": 8.64,
+      "score_version": 2
+    },
+    "1620": {
+      "count": 1,
+      "baseline": 7.57,
+      "score_version": 2
+    },
+    "2463": {
+      "count": 1,
+      "baseline": 7.28,
+      "score_version": 2
+    },
+    "1887": {
+      "count": 1,
+      "baseline": 9.39,
+      "score_version": 2
+    },
+    "1999": {
+      "count": 1,
+      "baseline": 8.57,
+      "score_version": 2
+    },
+    "2136": {
+      "count": 1,
+      "baseline": 10.06,
+      "score_version": 2
+    },
+    "1941": {
+      "count": 1,
+      "baseline": 9.96,
       "score_version": 2
     }
   }
