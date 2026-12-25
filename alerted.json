@@ -6965,6 +6965,23 @@
       "count": 1,
       "baseline": 12.6,
       "score_version": 2
+    },
+    "6790": {
+      "count": 1,
+      "baseline": 20.0,
+      "score_version": 2
+    },
+    "12482": {
+      "count": 1,
+      "baseline": 16.5,
+      "score_version": 2
+    }
+  },
+  "nba-2026-12-25": {
+    "1487": {
+      "count": 1,
+      "baseline": 6.5,
+      "score_version": 2
     }
   }
 }
