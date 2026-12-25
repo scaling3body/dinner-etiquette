@@ -6959,5 +6959,12 @@
       "baseline": 10.61,
       "score_version": 2
     }
+  },
+  "nfl-2026-16": {
+    "11628": {
+      "count": 1,
+      "baseline": 12.6,
+      "score_version": 2
+    }
   }
 }

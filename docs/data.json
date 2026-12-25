@@ -1,6 +1,85 @@
 {
-  "last_updated": "2026-12-25T01:09:30.976397+00:00",
+  "last_updated": "2026-12-25T07:38:30.487346+00:00",
   "recent_alerts": [
+    {
+      "sport": "nfl",
+      "player_name": "Marvin Harrison Jr.",
+      "player_id": "11628",
+      "message": "⏱ Delayed alert · game date 2026-12-24\n🏈 🔥 BREAKOUT: Marvin Harrison Jr. (HOU) scored 12.6 pts [Final] vs a projection of 4.24 (297.2% of projection).",
+      "kind": "breakout",
+      "level": 1,
+      "game_date": "2026-12-24",
+      "game_id": "401873140",
+      "game_label": "PHI vs HOU",
+      "game_status": "Final",
+      "score": 12.6,
+      "actual_stats": {
+        "anytime_tds": 1.0,
+        "bonus_fd_wr": 3.0,
+        "bonus_rec_wr": 6.0,
+        "gms_active": 1.0,
+        "gp": 1.0,
+        "gs": 1.0,
+        "h1_rec_yd": 14.0,
+        "pos_rank_half_ppr": 1.0,
+        "pos_rank_ppr": 1.0,
+        "pos_rank_std": 1.0,
+        "pts_half_ppr": 15.6,
+        "pts_ppr": 18.6,
+        "pts_std": 12.6,
+        "q1_rec_yd": 11.0,
+        "rec": 6.0,
+        "rec_0_4": 2.0,
+        "rec_10_19": 2.0,
+        "rec_20_29": 1.0,
+        "rec_5_9": 1.0,
+        "rec_air_yd": 65.0,
+        "rec_fd": 3.0,
+        "rec_lng": 29.0,
+        "rec_td": 1.0,
+        "rec_td_lng": 29.0,
+        "rec_tgt": 8.0,
+        "rec_yar": 1.0,
+        "rec_yd": 66.0,
+        "rec_ypr": 11.0,
+        "rec_ypt": 8.25,
+        "rush_rec_yd": 66.0
+      },
+      "projected_stats": {
+        "adp_dd_ppr": 181.0,
+        "bonus_rec_wr": 1.74,
+        "def_fum_td": 0.0,
+        "fum": 0.02,
+        "fum_lost": 0.01,
+        "gp": 1.0,
+        "pos_adp_dd_ppr": 74.0,
+        "pts_half_ppr": 5.12,
+        "pts_ppr": 5.99,
+        "pts_std": 4.25,
+        "rec": 1.74,
+        "rec_0_4": 0.35,
+        "rec_10_19": 0.52,
+        "rec_20_29": 0.35,
+        "rec_2pt": 0.01,
+        "rec_30_39": 0.17,
+        "rec_40p": 0.17,
+        "rec_5_9": 0.35,
+        "rec_fd": 2.62,
+        "rec_td": 0.27,
+        "rec_tgt": 3.25,
+        "rec_yd": 26.23
+      },
+      "projection_pct": 297.2,
+      "delayed": true,
+      "availability": null,
+      "event_id": "d9fa685626a98a14f8f17820",
+      "timestamp": "2026-12-25T07:38:30.214882+00:00",
+      "detected_at": "2026-12-25T07:38:29.371317+00:00",
+      "notified": true,
+      "message_ids": [
+        685
+      ]
+    },
     {
       "sport": "nba",
       "player_name": "Nate Bittle",
@@ -18777,110 +18856,13 @@
       "message_ids": [
         648
       ]
-    },
-    {
-      "sport": "nba",
-      "player_name": "Jakob Poeltl",
-      "player_id": "1718",
-      "message": "⏱ Delayed alert · game date 2026-12-16\n🏀 OPPORTUNITY: Jakob Poeltl (TOR)\nExpanded involvement: 16 shot attempts in 30.47 minutes; shot/FT/turnover rate is at least 50% above projection. This is a usage proxy.\nQ4 · 2:01",
-      "kind": "opportunity",
-      "level": 1,
-      "game_date": "2026-12-16",
-      "game_id": "1393723994246479872",
-      "game_label": "TOR vs SAS",
-      "game_status": "Q4 · 2:01",
-      "score": -1.07,
-      "actual_stats": {
-        "q2_sp": 389.0,
-        "reb": 4.0,
-        "plus_minus": -20.0,
-        "min": 30.47,
-        "q4_pts": 7.0,
-        "blk_stl": 2.0,
-        "fga": 16.0,
-        "h1_reb": 2.0,
-        "oreb": 1.0,
-        "h2_reb": 2.0,
-        "fgmi": 5.0,
-        "pts": 24.0,
-        "q1_reb": 1.0,
-        "h2_pts": 14.0,
-        "h1_ast": 1.0,
-        "q3_reb": 2.0,
-        "dreb": 3.0,
-        "fgm": 11.0,
-        "pts_std": 19.0,
-        "pts_reb": 28.0,
-        "q2_pts": 6.0,
-        "ftmi": 3.0,
-        "stl": 1.0,
-        "q1_sp": 507.0,
-        "reb_ast": 5.0,
-        "fta": 5.0,
-        "to": 2.0,
-        "ast": 1.0,
-        "q3_sp": 485.0,
-        "blk": 1.0,
-        "h2_sp": 932.0,
-        "pf": 3.0,
-        "q1_ast": 1.0,
-        "h1_sp": 896.0,
-        "q1_pts": 4.0,
-        "q4_sp": 447.0,
-        "sp": 1828.0,
-        "h1_pts": 10.0,
-        "q2_reb": 1.0,
-        "q3_pts": 7.0,
-        "pts_reb_ast": 29.0,
-        "pts_std_dfs": 34.3,
-        "pts_ast": 25.0,
-        "ftm": 2.0,
-        "fg3m": 0.0,
-        "fgp": 0.6875,
-        "ftp": 0.4
-      },
-      "projected_stats": {
-        "ast": 2.13,
-        "blk": 0.89,
-        "dd": 0.3,
-        "dreb": 5.44,
-        "fga": 8.01,
-        "fgm": 4.61,
-        "fgmi": 3.4,
-        "fta": 2.13,
-        "ftm": 1.45,
-        "ftmi": 0.69,
-        "gp": 1.0,
-        "pts": 10.67,
-        "reb": 8.55,
-        "sp": 1832.16,
-        "stl": 1.15,
-        "td": 0.0,
-        "to": 1.51,
-        "tpa": 0.0,
-        "tpmi": 0.0,
-        "min": 30.536,
-        "fg3m": 0.0,
-        "fgp": 0.5755305867665419,
-        "ftp": 0.6807511737089202
-      },
-      "projection_pct": null,
-      "delayed": true,
-      "availability": null,
-      "event_id": "2ea1947b23f0df21034a5d08",
-      "timestamp": "2026-12-17T02:54:00.012680+00:00",
-      "detected_at": "2026-12-17T02:53:59.356177+00:00",
-      "notified": true,
-      "message_ids": [
-        648
-      ]
     }
   ],
   "pending_suggestions": [],
   "health": {
     "sleeper_nfl": {
       "consecutive_failures": 0,
-      "last_success": "2026-12-24T01:19:36.034900+00:00",
+      "last_success": "2026-12-25T07:38:29.341213+00:00",
       "last_failure": "2026-10-22T04:33:58.422499+00:00",
       "circuit_open": false
     },
@@ -18898,13 +18880,13 @@
     },
     "scoreboard": {
       "consecutive_failures": 0,
-      "last_success": "2026-12-25T01:09:30.538305+00:00",
+      "last_success": "2026-12-25T07:38:29.211435+00:00",
       "last_failure": null,
       "circuit_open": false
     },
     "telegram": {
       "consecutive_failures": 0,
-      "last_success": "2026-12-24T07:30:19.638842+00:00",
+      "last_success": "2026-12-25T07:38:30.280134+00:00",
       "last_failure": null,
       "circuit_open": false
     }
@@ -18912,24 +18894,88 @@
   "health_failure_threshold": 6,
   "stale_after_minutes": 15,
   "runtime": {
-    "last_started": "2026-12-25T01:09:29.047023+00:00",
+    "last_started": "2026-12-25T07:38:26.950138+00:00",
     "sports": {
       "nba": {
         "sport": "nba",
         "day": "2026-12-24",
         "status": "idle",
-        "checked_at": "2026-12-25T01:09:30.538322+00:00",
+        "checked_at": "2026-12-25T07:38:29.211457+00:00",
         "matched": 0
       },
       "nfl": {
         "sport": "nfl",
-        "day": "2026-12-24",
-        "status": "idle",
-        "checked_at": "2026-12-25T01:09:30.616693+00:00",
-        "matched": 0
+        "day": "2026-12-25",
+        "status": "checked",
+        "checked_at": "2026-12-25T07:38:29.341457+00:00",
+        "matched": 154,
+        "week": 16
       }
     },
     "games": [
+      {
+        "id": "401873141",
+        "date": "2026-12-25",
+        "teams": [
+          "CHI",
+          "GB"
+        ],
+        "week": 16,
+        "season": 2026,
+        "season_type": "regular",
+        "matchup": "CHI vs GB",
+        "state": "pre",
+        "final": false,
+        "period": 0,
+        "clock": "0:00",
+        "remaining_seconds": 0.0,
+        "detail": "12/25 - 1:00 PM EST",
+        "source": "ESPN",
+        "fetched_at": "2026-12-25T07:38:29.264465+00:00",
+        "sport": "nfl"
+      },
+      {
+        "id": "401873142",
+        "date": "2026-12-25",
+        "teams": [
+          "DEN",
+          "BUF"
+        ],
+        "week": 16,
+        "season": 2026,
+        "season_type": "regular",
+        "matchup": "DEN vs BUF",
+        "state": "pre",
+        "final": false,
+        "period": 0,
+        "clock": "0:00",
+        "remaining_seconds": 0.0,
+        "detail": "12/25 - 4:30 PM EST",
+        "source": "ESPN",
+        "fetched_at": "2026-12-25T07:38:29.264481+00:00",
+        "sport": "nfl"
+      },
+      {
+        "id": "401873143",
+        "date": "2026-12-25",
+        "teams": [
+          "SEA",
+          "LA"
+        ],
+        "week": 16,
+        "season": 2026,
+        "season_type": "regular",
+        "matchup": "SEA vs LA",
+        "state": "pre",
+        "final": false,
+        "period": 0,
+        "clock": "0:00",
+        "remaining_seconds": 0.0,
+        "detail": "12/25 - 8:15 PM EST",
+        "source": "ESPN",
+        "fetched_at": "2026-12-25T07:38:29.264486+00:00",
+        "sport": "nfl"
+      },
       {
         "id": "401873140",
         "date": "2026-12-24",
@@ -18941,14 +18987,14 @@
         "season": 2026,
         "season_type": "regular",
         "matchup": "PHI vs HOU",
-        "state": "pre",
-        "final": false,
-        "period": 0,
+        "state": "post",
+        "final": true,
+        "period": 4,
         "clock": "0:00",
         "remaining_seconds": 0.0,
-        "detail": "12/24 - 8:15 PM EST",
+        "detail": "Final",
         "source": "ESPN",
-        "fetched_at": "2026-12-25T01:09:30.575452+00:00",
+        "fetched_at": "2026-12-25T07:38:29.287556+00:00",
         "sport": "nfl"
       }
     ],
@@ -19024,21 +19070,22 @@
         "complete": true
       }
     },
-    "last_completed": "2026-12-25T01:09:30.798781+00:00",
+    "last_completed": "2026-12-25T07:38:30.346281+00:00",
     "checks": [
       {
         "sport": "nba",
         "day": "2026-12-24",
         "status": "idle",
-        "checked_at": "2026-12-25T01:09:30.538322+00:00",
+        "checked_at": "2026-12-25T07:38:29.211457+00:00",
         "matched": 0
       },
       {
         "sport": "nfl",
-        "day": "2026-12-24",
-        "status": "idle",
-        "checked_at": "2026-12-25T01:09:30.616693+00:00",
-        "matched": 0
+        "day": "2026-12-25",
+        "status": "checked",
+        "checked_at": "2026-12-25T07:38:29.341457+00:00",
+        "matched": 154,
+        "week": 16
       }
     ]
   },
