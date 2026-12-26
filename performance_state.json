@@ -2,12 +2,6 @@
   "players": {
     "nba:1362": [
       {
-        "date": "2026-11-18",
-        "score": -2.61,
-        "qualifies": false,
-        "minutes": 31.33
-      },
-      {
         "date": "2026-11-21",
         "score": 4.93,
         "qualifies": false,
@@ -72,6 +66,12 @@
         "score": 5.87,
         "qualifies": false,
         "minutes": 33.87
+      },
+      {
+        "date": "2026-12-25",
+        "score": 3.56,
+        "qualifies": false,
+        "minutes": 32.3
       }
     ],
     "nba:1534": [
@@ -143,7 +143,7 @@
       },
       {
         "date": "2026-12-25",
-        "score": -3.72,
+        "score": -3.7,
         "qualifies": false,
         "minutes": 14.57
       }
@@ -742,12 +742,6 @@
     ],
     "nba:4752": [
       {
-        "date": "2026-11-27",
-        "score": 3.75,
-        "qualifies": false,
-        "minutes": 15.98
-      },
-      {
         "date": "2026-11-29",
         "score": -4.53,
         "qualifies": false,
@@ -812,6 +806,12 @@
         "score": -3.3,
         "qualifies": false,
         "minutes": 4.22
+      },
+      {
+        "date": "2026-12-25",
+        "score": -0.09,
+        "qualifies": false,
+        "minutes": 12.03
       }
     ],
     "nba:4753": [
@@ -890,12 +890,6 @@
     ],
     "nba:1141": [
       {
-        "date": "2026-11-25",
-        "score": 0.76,
-        "qualifies": false,
-        "minutes": 27.83
-      },
-      {
         "date": "2026-11-27",
         "score": -3.35,
         "qualifies": false,
@@ -960,6 +954,12 @@
         "score": 0.52,
         "qualifies": false,
         "minutes": 20.33
+      },
+      {
+        "date": "2026-12-25",
+        "score": 0.14,
+        "qualifies": false,
+        "minutes": 16.7
       }
     ],
     "nba:1934": [
@@ -1112,12 +1112,6 @@
     ],
     "nba:2268": [
       {
-        "date": "2026-11-21",
-        "score": -7.0,
-        "qualifies": false,
-        "minutes": 17.22
-      },
-      {
         "date": "2026-11-22",
         "score": -2.98,
         "qualifies": false,
@@ -1182,6 +1176,12 @@
         "score": 3.19,
         "qualifies": false,
         "minutes": 19.9
+      },
+      {
+        "date": "2026-12-25",
+        "score": 2.91,
+        "qualifies": false,
+        "minutes": 6.62
       }
     ],
     "nba:2494": [
@@ -1327,7 +1327,7 @@
       },
       {
         "date": "2026-12-25",
-        "score": -5.24,
+        "score": -5.22,
         "qualifies": false,
         "minutes": 34.93
       }
@@ -1549,18 +1549,12 @@
       },
       {
         "date": "2026-12-25",
-        "score": 0.8,
+        "score": 0.79,
         "qualifies": false,
         "minutes": 33.42
       }
     ],
     "nba:1822": [
-      {
-        "date": "2026-11-27",
-        "score": -1.94,
-        "qualifies": false,
-        "minutes": 37.68
-      },
       {
         "date": "2026-11-29",
         "score": -5.28,
@@ -1626,6 +1620,12 @@
         "score": -8.23,
         "qualifies": false,
         "minutes": 41.15
+      },
+      {
+        "date": "2026-12-25",
+        "score": 11.22,
+        "qualifies": true,
+        "minutes": 30.33
       }
     ],
     "nba:1831": [
@@ -1845,7 +1845,7 @@
       },
       {
         "date": "2026-12-25",
-        "score": -1.63,
+        "score": -1.64,
         "qualifies": false,
         "minutes": 37.8
       }
@@ -1919,7 +1919,7 @@
       },
       {
         "date": "2026-12-25",
-        "score": -3.17,
+        "score": -3.18,
         "qualifies": false,
         "minutes": 37.65
       }
@@ -2067,7 +2067,7 @@
       },
       {
         "date": "2026-12-25",
-        "score": -6.09,
+        "score": -6.07,
         "qualifies": false,
         "minutes": 34.52
       }
@@ -2141,18 +2141,12 @@
       },
       {
         "date": "2026-12-25",
-        "score": -0.49,
+        "score": -0.47,
         "qualifies": false,
         "minutes": 35.27
       }
     ],
     "nba:1711": [
-      {
-        "date": "2026-11-04",
-        "score": 5.21,
-        "qualifies": false,
-        "minutes": 36.8
-      },
       {
         "date": "2026-11-06",
         "score": -1.34,
@@ -2218,15 +2212,15 @@
         "score": 2.09,
         "qualifies": false,
         "minutes": 31.3
+      },
+      {
+        "date": "2026-12-25",
+        "score": -4.37,
+        "qualifies": false,
+        "minutes": 26.43
       }
     ],
     "nba:1830": [
-      {
-        "date": "2026-11-27",
-        "score": -1.25,
-        "qualifies": false,
-        "minutes": 30.78
-      },
       {
         "date": "2026-11-29",
         "score": 1.84,
@@ -2292,15 +2286,15 @@
         "score": 7.85,
         "qualifies": true,
         "minutes": 37.58
+      },
+      {
+        "date": "2026-12-25",
+        "score": 1.75,
+        "qualifies": false,
+        "minutes": 22.73
       }
     ],
     "nba:1887": [
-      {
-        "date": "2026-11-16",
-        "score": -5.22,
-        "qualifies": false,
-        "minutes": 17.73
-      },
       {
         "date": "2026-11-18",
         "score": -3.8,
@@ -2366,15 +2360,15 @@
         "score": 5.95,
         "qualifies": false,
         "minutes": 24.28
+      },
+      {
+        "date": "2026-12-25",
+        "score": -0.8,
+        "qualifies": false,
+        "minutes": 13.78
       }
     ],
     "nba:2126": [
-      {
-        "date": "2026-11-25",
-        "score": -2.59,
-        "qualifies": false,
-        "minutes": 37.27
-      },
       {
         "date": "2026-11-27",
         "score": -9.96,
@@ -2440,6 +2434,12 @@
         "score": -7.05,
         "qualifies": false,
         "minutes": 31.0
+      },
+      {
+        "date": "2026-12-25",
+        "score": 3.92,
+        "qualifies": false,
+        "minutes": 36.93
       }
     ],
     "nba:2128": [
@@ -2518,12 +2518,6 @@
     ],
     "nba:2329": [
       {
-        "date": "2026-11-29",
-        "score": -1.84,
-        "qualifies": false,
-        "minutes": 27.17
-      },
-      {
         "date": "2026-11-30",
         "score": -4.01,
         "qualifies": false,
@@ -2588,6 +2582,12 @@
         "score": -1.75,
         "qualifies": false,
         "minutes": 15.52
+      },
+      {
+        "date": "2026-12-25",
+        "score": -4.42,
+        "qualifies": false,
+        "minutes": 14.97
       }
     ],
     "nba:2438": [
@@ -2760,12 +2760,6 @@
     ],
     "nba:2749": [
       {
-        "date": "2026-11-25",
-        "score": 3.34,
-        "qualifies": false,
-        "minutes": 12.7
-      },
-      {
         "date": "2026-11-27",
         "score": 0.12,
         "qualifies": false,
@@ -2830,6 +2824,12 @@
         "score": 0.36,
         "qualifies": false,
         "minutes": 18.88
+      },
+      {
+        "date": "2026-12-25",
+        "score": 0.12,
+        "qualifies": false,
+        "minutes": 17.38
       }
     ],
     "nba:4754": [
@@ -2901,18 +2901,12 @@
       },
       {
         "date": "2026-12-25",
-        "score": -7.01,
+        "score": -7.03,
         "qualifies": false,
         "minutes": 35.43
       }
     ],
     "nba:1074": [
-      {
-        "date": "2026-11-21",
-        "score": 1.75,
-        "qualifies": false,
-        "minutes": 37.12
-      },
       {
         "date": "2026-11-24",
         "score": 5.59,
@@ -2978,6 +2972,12 @@
         "score": -2.08,
         "qualifies": false,
         "minutes": 42.68
+      },
+      {
+        "date": "2026-12-25",
+        "score": -7.1,
+        "qualifies": false,
+        "minutes": 25.33
       }
     ],
     "nba:1511": [
@@ -3278,12 +3278,6 @@
     ],
     "nba:2302": [
       {
-        "date": "2026-11-24",
-        "score": 3.06,
-        "qualifies": false,
-        "minutes": 24.97
-      },
-      {
         "date": "2026-11-27",
         "score": -0.15,
         "qualifies": false,
@@ -3348,6 +3342,12 @@
         "score": 2.05,
         "qualifies": false,
         "minutes": 26.87
+      },
+      {
+        "date": "2026-12-25",
+        "score": 4.89,
+        "qualifies": false,
+        "minutes": 27.6
       }
     ],
     "nba:2453": [
@@ -3371,12 +3371,6 @@
       }
     ],
     "nba:2477": [
-      {
-        "date": "2026-11-23",
-        "score": -0.07,
-        "qualifies": false,
-        "minutes": 19.55
-      },
       {
         "date": "2026-11-25",
         "score": -2.07,
@@ -3442,15 +3436,15 @@
         "score": -0.72,
         "qualifies": false,
         "minutes": 20.15
+      },
+      {
+        "date": "2026-12-25",
+        "score": -0.06,
+        "qualifies": false,
+        "minutes": 5.13
       }
     ],
     "nba:2608": [
-      {
-        "date": "2026-11-24",
-        "score": -1.29,
-        "qualifies": false,
-        "minutes": 5.27
-      },
       {
         "date": "2026-11-30",
         "score": 9.85,
@@ -3516,15 +3510,15 @@
         "score": 2.58,
         "qualifies": false,
         "minutes": 14.78
+      },
+      {
+        "date": "2026-12-25",
+        "score": 4.98,
+        "qualifies": false,
+        "minutes": 19.4
       }
     ],
     "nba:2721": [
-      {
-        "date": "2026-11-27",
-        "score": -5.21,
-        "qualifies": false,
-        "minutes": 12.37
-      },
       {
         "date": "2026-11-29",
         "score": 2.33,
@@ -3590,6 +3584,12 @@
         "score": 1.41,
         "qualifies": false,
         "minutes": 27.82
+      },
+      {
+        "date": "2026-12-25",
+        "score": 2.85,
+        "qualifies": false,
+        "minutes": 15.85
       }
     ],
     "nba:2776": [
@@ -3668,12 +3668,6 @@
     ],
     "nba:4737": [
       {
-        "date": "2026-11-25",
-        "score": 2.73,
-        "qualifies": false,
-        "minutes": 35.9
-      },
-      {
         "date": "2026-11-27",
         "score": -0.71,
         "qualifies": false,
@@ -3738,6 +3732,12 @@
         "score": -8.85,
         "qualifies": false,
         "minutes": 29.4
+      },
+      {
+        "date": "2026-12-25",
+        "score": 6.44,
+        "qualifies": true,
+        "minutes": 31.35
       }
     ],
     "nba:4888": [
@@ -3890,12 +3890,6 @@
     ],
     "nba:1983": [
       {
-        "date": "2026-11-25",
-        "score": 0.05,
-        "qualifies": false,
-        "minutes": 14.97
-      },
-      {
         "date": "2026-11-27",
         "score": 5.54,
         "qualifies": false,
@@ -3960,15 +3954,15 @@
         "score": 3.89,
         "qualifies": false,
         "minutes": 25.68
+      },
+      {
+        "date": "2026-12-25",
+        "score": 3.27,
+        "qualifies": false,
+        "minutes": 17.85
       }
     ],
     "nba:2142": [
-      {
-        "date": "2026-11-22",
-        "score": -1.14,
-        "qualifies": false,
-        "minutes": 27.8
-      },
       {
         "date": "2026-11-24",
         "score": -0.53,
@@ -4034,6 +4028,12 @@
         "score": -2.67,
         "qualifies": false,
         "minutes": 30.12
+      },
+      {
+        "date": "2026-12-25",
+        "score": 1.05,
+        "qualifies": false,
+        "minutes": 26.87
       }
     ],
     "nba:2322": [
@@ -4226,12 +4226,6 @@
     ],
     "nba:1589": [
       {
-        "date": "2026-11-29",
-        "score": 1.53,
-        "qualifies": false,
-        "minutes": 18.2
-      },
-      {
         "date": "2026-12-01",
         "score": -0.25,
         "qualifies": false,
@@ -4296,6 +4290,12 @@
         "score": 2.6,
         "qualifies": false,
         "minutes": 15.5
+      },
+      {
+        "date": "2026-12-25",
+        "score": 0.76,
+        "qualifies": false,
+        "minutes": 20.45
       }
     ],
     "nba:1604": [
@@ -4904,6 +4904,12 @@
         "score": -1.51,
         "qualifies": false,
         "minutes": 3.23
+      },
+      {
+        "date": "2026-12-25",
+        "score": -0.86,
+        "qualifies": false,
+        "minutes": 3.8
       }
     ],
     "nba:2145": [
@@ -5056,12 +5062,6 @@
     ],
     "nba:2301": [
       {
-        "date": "2026-11-27",
-        "score": -1.94,
-        "qualifies": false,
-        "minutes": 35.87
-      },
-      {
         "date": "2026-11-29",
         "score": -4.97,
         "qualifies": false,
@@ -5126,6 +5126,12 @@
         "score": -2.65,
         "qualifies": false,
         "minutes": 32.28
+      },
+      {
+        "date": "2026-12-25",
+        "score": -6.33,
+        "qualifies": false,
+        "minutes": 19.92
       }
     ],
     "nba:2305": [
@@ -5904,12 +5910,6 @@
     ],
     "nba:2768": [
       {
-        "date": "2026-11-27",
-        "score": -2.25,
-        "qualifies": false,
-        "minutes": 30.18
-      },
-      {
         "date": "2026-11-29",
         "score": 2.59,
         "qualifies": false,
@@ -5974,6 +5974,12 @@
         "score": -1.78,
         "qualifies": false,
         "minutes": 23.7
+      },
+      {
+        "date": "2026-12-25",
+        "score": -1.24,
+        "qualifies": false,
+        "minutes": 18.48
       }
     ],
     "nba:4744": [
@@ -7042,12 +7048,6 @@
     ],
     "nba:1380": [
       {
-        "date": "2026-11-27",
-        "score": -2.65,
-        "qualifies": false,
-        "minutes": 31.92
-      },
-      {
         "date": "2026-11-29",
         "score": -0.08,
         "qualifies": false,
@@ -7112,6 +7112,12 @@
         "score": 0.5,
         "qualifies": false,
         "minutes": 25.47
+      },
+      {
+        "date": "2026-12-25",
+        "score": -2.5,
+        "qualifies": false,
+        "minutes": 27.7
       }
     ],
     "nba:1444": [
@@ -7190,12 +7196,6 @@
     ],
     "nba:1525": [
       {
-        "date": "2026-11-25",
-        "score": -2.59,
-        "qualifies": false,
-        "minutes": 23.95
-      },
-      {
         "date": "2026-11-27",
         "score": 4.53,
         "qualifies": false,
@@ -7260,6 +7260,12 @@
         "score": -1.06,
         "qualifies": false,
         "minutes": 14.42
+      },
+      {
+        "date": "2026-12-25",
+        "score": -0.49,
+        "qualifies": false,
+        "minutes": 27.37
       }
     ],
     "nba:1535": [
@@ -7634,12 +7640,6 @@
     ],
     "nba:1846": [
       {
-        "date": "2026-11-29",
-        "score": -3.86,
-        "qualifies": false,
-        "minutes": 38.48
-      },
-      {
         "date": "2026-12-01",
         "score": -8.76,
         "qualifies": false,
@@ -7704,6 +7704,12 @@
         "score": -5.54,
         "qualifies": false,
         "minutes": 28.43
+      },
+      {
+        "date": "2026-12-25",
+        "score": -8.9,
+        "qualifies": false,
+        "minutes": 22.12
       }
     ],
     "nba:1959": [
@@ -8276,12 +8282,6 @@
     ],
     "nba:2280": [
       {
-        "date": "2026-11-27",
-        "score": -4.46,
-        "qualifies": false,
-        "minutes": 16.27
-      },
-      {
         "date": "2026-11-29",
         "score": -2.7,
         "qualifies": false,
@@ -8346,6 +8346,12 @@
         "score": 1.72,
         "qualifies": false,
         "minutes": 18.15
+      },
+      {
+        "date": "2026-12-25",
+        "score": -5.46,
+        "qualifies": false,
+        "minutes": 18.62
       }
     ],
     "nba:2303": [
@@ -8498,12 +8504,6 @@
     ],
     "nba:2444": [
       {
-        "date": "2026-11-27",
-        "score": -0.78,
-        "qualifies": false,
-        "minutes": 33.73
-      },
-      {
         "date": "2026-11-29",
         "score": -0.83,
         "qualifies": false,
@@ -8568,6 +8568,12 @@
         "score": -5.78,
         "qualifies": false,
         "minutes": 17.88
+      },
+      {
+        "date": "2026-12-25",
+        "score": -3.51,
+        "qualifies": false,
+        "minutes": 27.73
       }
     ],
     "nba:2445": [
@@ -8720,12 +8726,6 @@
     ],
     "nba:2480": [
       {
-        "date": "2026-11-14",
-        "score": 3.8,
-        "qualifies": false,
-        "minutes": 11.15
-      },
-      {
         "date": "2026-11-22",
         "score": 10.06,
         "qualifies": true,
@@ -8790,6 +8790,12 @@
         "score": -3.1,
         "qualifies": false,
         "minutes": 17.35
+      },
+      {
+        "date": "2026-12-25",
+        "score": -0.68,
+        "qualifies": false,
+        "minutes": 18.13
       }
     ],
     "nba:2521": [
@@ -9756,12 +9762,6 @@
     ],
     "nba:1029": [
       {
-        "date": "2026-10-24",
-        "score": -0.23,
-        "qualifies": false,
-        "minutes": 21.12
-      },
-      {
         "date": "2026-10-26",
         "score": -4.58,
         "qualifies": false,
@@ -9826,15 +9826,15 @@
         "score": 0.84,
         "qualifies": false,
         "minutes": 15.88
+      },
+      {
+        "date": "2026-12-25",
+        "score": 3.06,
+        "qualifies": false,
+        "minutes": 9.97
       }
     ],
     "nba:1081": [
-      {
-        "date": "2026-11-29",
-        "score": -2.87,
-        "qualifies": false,
-        "minutes": 29.8
-      },
       {
         "date": "2026-12-01",
         "score": 3.84,
@@ -9900,6 +9900,12 @@
         "score": 0.49,
         "qualifies": false,
         "minutes": 23.23
+      },
+      {
+        "date": "2026-12-25",
+        "score": -9.28,
+        "qualifies": false,
+        "minutes": 18.57
       }
     ],
     "nba:1257": [
@@ -11014,12 +11020,6 @@
     ],
     "nba:2258": [
       {
-        "date": "2026-11-27",
-        "score": 0.78,
-        "qualifies": false,
-        "minutes": 25.83
-      },
-      {
         "date": "2026-11-29",
         "score": -6.84,
         "qualifies": false,
@@ -11084,6 +11084,12 @@
         "score": -3.76,
         "qualifies": false,
         "minutes": 21.85
+      },
+      {
+        "date": "2026-12-25",
+        "score": -2.9,
+        "qualifies": false,
+        "minutes": 32.43
       }
     ],
     "nba:2306": [
@@ -13396,12 +13402,6 @@
     ],
     "nba:2017": [
       {
-        "date": "2026-11-23",
-        "score": 5.26,
-        "qualifies": false,
-        "minutes": 26.78
-      },
-      {
         "date": "2026-11-27",
         "score": 1.53,
         "qualifies": false,
@@ -13466,6 +13466,12 @@
         "score": -4.51,
         "qualifies": false,
         "minutes": 15.8
+      },
+      {
+        "date": "2026-12-25",
+        "score": 3.75,
+        "qualifies": false,
+        "minutes": 26.58
       }
     ],
     "nba:2054": [
@@ -13766,12 +13772,6 @@
     ],
     "nba:2296": [
       {
-        "date": "2026-11-27",
-        "score": -1.29,
-        "qualifies": false,
-        "minutes": 13.18
-      },
-      {
         "date": "2026-11-29",
         "score": -0.79,
         "qualifies": false,
@@ -13836,6 +13836,12 @@
         "score": 2.35,
         "qualifies": false,
         "minutes": 16.43
+      },
+      {
+        "date": "2026-12-25",
+        "score": -3.68,
+        "qualifies": false,
+        "minutes": 13.28
       }
     ],
     "nba:2299": [
@@ -13988,12 +13994,6 @@
     ],
     "nba:2441": [
       {
-        "date": "2026-11-27",
-        "score": 1.17,
-        "qualifies": false,
-        "minutes": 34.67
-      },
-      {
         "date": "2026-11-29",
         "score": -4.59,
         "qualifies": false,
@@ -14058,6 +14058,12 @@
         "score": -5.72,
         "qualifies": false,
         "minutes": 25.07
+      },
+      {
+        "date": "2026-12-25",
+        "score": -0.81,
+        "qualifies": false,
+        "minutes": 27.78
       }
     ],
     "nba:2458": [
@@ -16888,6 +16894,12 @@
         "score": -2.82,
         "qualifies": false,
         "minutes": 1.9
+      },
+      {
+        "date": "2026-12-25",
+        "score": 0.18,
+        "qualifies": false,
+        "minutes": 3.8
       }
     ],
     "nba:2563": [
@@ -18940,12 +18952,6 @@
     ],
     "nba:2316": [
       {
-        "date": "2026-11-27",
-        "score": -1.15,
-        "qualifies": false,
-        "minutes": 36.15
-      },
-      {
         "date": "2026-11-29",
         "score": 2.36,
         "qualifies": false,
@@ -19010,6 +19016,12 @@
         "score": -6.17,
         "qualifies": false,
         "minutes": 27.42
+      },
+      {
+        "date": "2026-12-25",
+        "score": -6.71,
+        "qualifies": false,
+        "minutes": 34.27
       }
     ],
     "nba:2432": [
@@ -21364,6 +21376,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:12752": [
@@ -21488,6 +21506,12 @@
       {
         "date": "2026-11-26",
         "score": -20.053475935828878,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": 37.41496598639456,
         "qualifies": false,
         "minutes": null
       }
@@ -21666,6 +21690,12 @@
         "score": 619.047619047619,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": 800.0,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:13421": [
@@ -21823,6 +21853,12 @@
         "date": "2026-12-19",
         "score": 113.01989150090415,
         "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": 180.50541516245485,
+        "qualifies": true,
         "minutes": null
       }
     ],
@@ -22024,6 +22060,12 @@
         "score": 106.02910602910602,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": 80.16877637130801,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:6952": [
@@ -22071,6 +22113,12 @@
       },
       {
         "date": "2026-12-19",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -22122,6 +22170,12 @@
       {
         "date": "2026-12-19",
         "score": 104.78359908883827,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": 20.833333333333332,
         "qualifies": false,
         "minutes": null
       }
@@ -22215,6 +22269,12 @@
       },
       {
         "date": "2026-12-19",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -22315,6 +22375,12 @@
       },
       {
         "date": "2026-12-19",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -22612,6 +22678,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:9501": [
@@ -22711,6 +22783,12 @@
         "date": "2026-12-19",
         "score": 168.141592920354,
         "qualifies": true,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": 24.336283185840713,
+        "qualifies": false,
         "minutes": null
       }
     ],
@@ -23056,6 +23134,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:13028": [
@@ -23147,6 +23231,12 @@
       },
       {
         "date": "2026-12-19",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -23285,6 +23375,12 @@
       },
       {
         "date": "2026-12-19",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -23488,6 +23584,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:12707": [
@@ -23538,6 +23640,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:8367": [
@@ -23585,6 +23693,12 @@
       },
       {
         "date": "2026-12-19",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -23858,6 +23972,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:8479": [
@@ -23905,6 +24025,12 @@
       },
       {
         "date": "2026-12-19",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -23958,6 +24084,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:8755": [
@@ -24005,6 +24137,12 @@
       },
       {
         "date": "2026-12-19",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -24258,6 +24396,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:11760": [
@@ -24299,6 +24443,12 @@
       },
       {
         "date": "2026-12-13",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -24349,6 +24499,12 @@
       },
       {
         "date": "2026-12-19",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -24440,6 +24596,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:13512": [
@@ -24463,6 +24625,12 @@
       },
       {
         "date": "2026-12-19",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -24563,6 +24731,12 @@
       },
       {
         "date": "2026-12-19",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -24904,6 +25078,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:11036": [
@@ -25128,6 +25308,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:7921": [
@@ -25225,6 +25411,12 @@
       },
       {
         "date": "2026-12-19",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -25422,6 +25614,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:6290": [
@@ -25469,6 +25667,12 @@
       },
       {
         "date": "2026-12-19",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -25804,6 +26008,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:13411": [
@@ -25852,6 +26062,12 @@
       {
         "date": "2026-12-19",
         "score": 20.97902097902098,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": 0.0,
         "qualifies": false,
         "minutes": null
       }
@@ -25951,6 +26167,12 @@
       },
       {
         "date": "2026-12-19",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -26054,6 +26276,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:11768": [
@@ -26101,6 +26329,12 @@
       },
       {
         "date": "2026-12-19",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -26195,6 +26429,12 @@
       },
       {
         "date": "2026-12-19",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -26298,6 +26538,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:6825": [
@@ -26348,6 +26594,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:6839": [
@@ -26395,6 +26647,12 @@
       },
       {
         "date": "2026-12-19",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -26548,6 +26806,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:12713": [
@@ -26695,6 +26959,12 @@
       },
       {
         "date": "2026-12-19",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -26848,6 +27118,12 @@
         "score": 4000.0,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": 0.0,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:4959": [
@@ -26895,6 +27171,12 @@
       },
       {
         "date": "2026-12-19",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -26948,6 +27230,12 @@
         "score": 100.75566750629723,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": 120.06861063464838,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:8293": [
@@ -26995,6 +27283,12 @@
       },
       {
         "date": "2026-12-19",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -27048,6 +27342,12 @@
         "score": 54.495912806539515,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": 38.56041131105398,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:10235": [
@@ -27089,6 +27389,12 @@
       },
       {
         "date": "2026-12-19",
+        "score": 0.0,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": 0.0,
         "qualifies": false,
         "minutes": null
@@ -27142,6 +27448,12 @@
         "score": 171.69297768100162,
         "qualifies": true,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": 40.0,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:12616": [
@@ -27192,6 +27504,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:12035": [
@@ -27215,6 +27533,12 @@
       },
       {
         "date": "2026-12-19",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -27265,6 +27589,12 @@
       },
       {
         "date": "2026-12-19",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -27518,6 +27848,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:11256": [
@@ -27565,6 +27901,12 @@
       },
       {
         "date": "2026-12-19",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -27618,6 +27960,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:12267": [
@@ -27668,11 +28016,23 @@
         "score": 0.0,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": 0.0,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:13966": [
       {
         "date": "2026-10-22",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -27726,6 +28086,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:3247": [
@@ -27773,6 +28139,12 @@
       },
       {
         "date": "2026-12-19",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -27826,6 +28198,12 @@
         "score": 66.46525679758308,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": 100.67114093959732,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:13827": [
@@ -27868,6 +28246,12 @@
       {
         "date": "2026-12-10",
         "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": 0.0,
         "qualifies": false,
         "minutes": null
       }
@@ -28002,6 +28386,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:12208": [
@@ -28049,6 +28439,12 @@
       },
       {
         "date": "2026-12-19",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -28178,6 +28574,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:11395": [
@@ -28248,6 +28650,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:5843": [
@@ -28298,6 +28706,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:8363": [
@@ -28345,6 +28759,12 @@
       },
       {
         "date": "2026-12-19",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -28896,12 +29316,6 @@
     ],
     "nba:1892": [
       {
-        "date": "2026-11-27",
-        "score": -0.5,
-        "qualifies": false,
-        "minutes": 14.82
-      },
-      {
         "date": "2026-11-29",
         "score": 0.48,
         "qualifies": false,
@@ -28966,6 +29380,12 @@
         "score": -2.72,
         "qualifies": false,
         "minutes": 12.6
+      },
+      {
+        "date": "2026-12-25",
+        "score": 2.48,
+        "qualifies": false,
+        "minutes": 19.83
       }
     ],
     "nba:2564": [
@@ -30086,12 +30506,6 @@
     ],
     "nba:2008": [
       {
-        "date": "2026-11-04",
-        "score": -1.32,
-        "qualifies": false,
-        "minutes": 21.95
-      },
-      {
         "date": "2026-11-06",
         "score": -5.74,
         "qualifies": false,
@@ -30156,6 +30570,12 @@
         "score": 0.16,
         "qualifies": false,
         "minutes": 23.35
+      },
+      {
+        "date": "2026-12-25",
+        "score": 0.62,
+        "qualifies": false,
+        "minutes": 22.4
       }
     ],
     "nba:2490": [
@@ -39726,6 +40146,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:HOU": [
@@ -43415,6 +43841,12 @@
       },
       {
         "date": "2026-12-20",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -76412,6 +76844,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:13215": [
@@ -77311,6 +77749,12 @@
       },
       {
         "date": "2026-12-20",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -87280,6 +87724,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:10941": [
@@ -87353,6 +87803,12 @@
       },
       {
         "date": "2026-12-20",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -87548,6 +88004,12 @@
       {
         "date": "2026-12-20",
         "score": 82.1917808219178,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": 46.15384615384615,
         "qualifies": false,
         "minutes": null
       }
@@ -87900,6 +88362,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:13894": [
@@ -88056,6 +88524,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:11714": [
@@ -88103,6 +88577,12 @@
       },
       {
         "date": "2026-12-20",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -88204,6 +88684,12 @@
       {
         "date": "2026-12-20",
         "score": 333.33333333333337,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": 0.0,
         "qualifies": false,
         "minutes": null
       }
@@ -88370,6 +88856,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:5090": [
@@ -88449,6 +88941,12 @@
       },
       {
         "date": "2026-12-20",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -88552,6 +89050,12 @@
         "score": 102.49307479224376,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": 74.24242424242425,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:4986": [
@@ -88652,6 +89156,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:12565": [
@@ -88749,6 +89259,12 @@
       },
       {
         "date": "2026-12-20",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -88858,6 +89374,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:10955": [
@@ -88955,6 +89477,12 @@
       },
       {
         "date": "2026-12-20",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -89276,6 +89804,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:12111": [
@@ -89323,6 +89857,12 @@
       },
       {
         "date": "2026-12-20",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -89530,6 +90070,12 @@
       {
         "date": "2026-12-20",
         "score": 119.6843489697501,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": 90.09952854897853,
         "qualifies": false,
         "minutes": null
       }
@@ -89823,6 +90369,12 @@
       },
       {
         "date": "2026-12-20",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -90346,6 +90898,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:7060": [
@@ -90475,6 +91033,12 @@
       },
       {
         "date": "2026-12-20",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -90804,6 +91368,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:13665": [
@@ -91016,6 +91586,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:11660": [
@@ -91063,6 +91639,12 @@
       },
       {
         "date": "2026-12-20",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -91486,6 +92068,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:11803": [
@@ -91636,6 +92224,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:2133": [
@@ -91733,6 +92327,12 @@
       },
       {
         "date": "2026-12-20",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -91836,6 +92436,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:4137": [
@@ -91936,6 +92542,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:6911": [
@@ -91971,6 +92583,12 @@
       },
       {
         "date": "2026-12-20",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -92021,6 +92639,12 @@
       },
       {
         "date": "2026-12-20",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -92206,6 +92830,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:11243": [
@@ -92253,6 +92883,12 @@
       },
       {
         "date": "2026-12-20",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -92306,6 +92942,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:8167": [
@@ -92354,6 +92996,12 @@
       {
         "date": "2026-12-20",
         "score": 82.97567954220314,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": 49.835526315789465,
         "qualifies": false,
         "minutes": null
       }
@@ -92406,6 +93054,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:5871": [
@@ -92453,6 +93107,12 @@
       },
       {
         "date": "2026-12-20",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -92756,6 +93416,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:12735": [
@@ -92803,6 +93469,12 @@
       },
       {
         "date": "2026-12-20",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -92906,6 +93578,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:7681": [
@@ -93006,6 +93684,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:8208": [
@@ -93053,6 +93737,12 @@
       },
       {
         "date": "2026-12-20",
+        "score": 0.0,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": 0.0,
         "qualifies": false,
         "minutes": null
@@ -93123,6 +93813,12 @@
       },
       {
         "date": "2026-12-13",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -93270,6 +93966,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:13074": [
@@ -93317,6 +94019,12 @@
       },
       {
         "date": "2026-12-20",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -93514,6 +94222,12 @@
         "score": 75.3968253968254,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": 112.63736263736261,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:12624": [
@@ -93683,6 +94397,12 @@
         "date": "2026-12-20",
         "score": 139.63963963963963,
         "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": 435.35620052770446,
+        "qualifies": true,
         "minutes": null
       }
     ],
@@ -94110,6 +94830,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:8472": [
@@ -94356,6 +95082,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:5991": [
@@ -94456,6 +95188,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:13393": [
@@ -94503,6 +95241,12 @@
       },
       {
         "date": "2026-12-20",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -94597,6 +95341,12 @@
       },
       {
         "date": "2026-12-20",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -94856,6 +95606,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:12554": [
@@ -95065,6 +95821,12 @@
       },
       {
         "date": "2026-12-20",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -95318,6 +96080,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:11799": [
@@ -95497,6 +96265,12 @@
       },
       {
         "date": "2026-12-20",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -95712,6 +96486,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:4066": [
@@ -95760,6 +96540,12 @@
       {
         "date": "2026-12-20",
         "score": 88.75739644970415,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": 0.0,
         "qualifies": false,
         "minutes": null
       }
@@ -95906,6 +96692,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:11686": [
@@ -95953,6 +96745,12 @@
       },
       {
         "date": "2026-12-20",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -96362,6 +97160,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:13466": [
@@ -96459,6 +97263,12 @@
       },
       {
         "date": "2026-12-20",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -96750,6 +97560,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:7936": [
@@ -96844,6 +97660,12 @@
         "score": 0.0,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": 58.82352941176471,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:6905": [
@@ -96891,6 +97713,12 @@
       },
       {
         "date": "2026-12-20",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -97044,6 +97872,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:11627": [
@@ -97094,6 +97928,12 @@
         "score": 841.2698412698413,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": 606.5573770491803,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:8071": [
@@ -97141,6 +97981,12 @@
       },
       {
         "date": "2026-12-20",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -97280,6 +98126,12 @@
       {
         "date": "2026-12-20",
         "score": 302.85714285714283,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": 0.0,
         "qualifies": false,
         "minutes": null
       }
@@ -97864,6 +98716,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:12798": [
@@ -98020,6 +98878,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:13013": [
@@ -98067,6 +98931,12 @@
       },
       {
         "date": "2026-12-20",
+        "score": 0.0,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": 0.0,
         "qualifies": false,
         "minutes": null
@@ -98167,6 +99037,12 @@
       },
       {
         "date": "2026-12-20",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -98414,6 +99290,12 @@
         "score": 93.45794392523365,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": 93.98496240601504,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:13671": [
@@ -98511,6 +99393,12 @@
       },
       {
         "date": "2026-12-20",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -98726,6 +99614,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:13721": [
@@ -98755,6 +99649,12 @@
       },
       {
         "date": "2026-11-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -98805,6 +99705,12 @@
       },
       {
         "date": "2026-12-20",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -99006,6 +99912,12 @@
       {
         "date": "2026-12-20",
         "score": 44.79283314669653,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": 108.843537414966,
         "qualifies": false,
         "minutes": null
       }
@@ -99348,6 +100260,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:11257": [
@@ -99433,6 +100351,12 @@
       },
       {
         "date": "2026-12-20",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -99692,6 +100616,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:11023": [
@@ -99739,6 +100669,12 @@
       },
       {
         "date": "2026-12-20",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -99898,6 +100834,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:12635": [
@@ -99960,6 +100902,12 @@
       {
         "date": "2026-11-25",
         "score": 34.188034188034194,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": 0.0,
         "qualifies": false,
         "minutes": null
       }
@@ -100162,6 +101110,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:7597": [
@@ -100248,6 +101202,12 @@
       {
         "date": "2026-12-20",
         "score": 185.56701030927834,
+        "qualifies": true,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": 170.7,
         "qualifies": true,
         "minutes": null
       }
@@ -100450,6 +101410,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:12770": [
@@ -100497,6 +101463,12 @@
       },
       {
         "date": "2026-12-20",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -100650,6 +101622,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:3678": [
@@ -100700,6 +101678,12 @@
         "score": 106.50887573964498,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": 166.2,
+        "qualifies": true,
+        "minutes": null
       }
     ],
     "nfl:11563": [
@@ -100749,6 +101733,12 @@
         "date": "2026-12-20",
         "score": 137.88150807899459,
         "qualifies": true,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": 112.99019607843137,
+        "qualifies": false,
         "minutes": null
       }
     ],
@@ -100900,6 +101890,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:12660": [
@@ -101003,6 +101999,12 @@
       },
       {
         "date": "2026-12-20",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -101690,6 +102692,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:8377": [
@@ -101737,6 +102745,12 @@
       },
       {
         "date": "2026-12-20",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -102684,6 +103698,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:11729": [
@@ -102834,6 +103854,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:13224": [
@@ -102875,6 +103901,12 @@
       },
       {
         "date": "2026-12-20",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -103032,6 +104064,12 @@
       {
         "date": "2026-12-20",
         "score": 38.46153846153846,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": 0.0,
         "qualifies": false,
         "minutes": null
       }
@@ -103224,6 +104262,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:3207": [
@@ -103356,6 +104400,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:11763": [
@@ -103403,6 +104453,12 @@
       },
       {
         "date": "2026-12-20",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -104082,6 +105138,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:4144": [
@@ -104124,6 +105186,12 @@
       {
         "date": "2026-12-20",
         "score": 31.630170316301705,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": 85.15815085158151,
         "qualifies": false,
         "minutes": null
       }
@@ -104232,6 +105300,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:13345": [
@@ -104280,6 +105354,12 @@
       {
         "date": "2026-12-20",
         "score": 102.52707581227436,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": 41.86795491143317,
         "qualifies": false,
         "minutes": null
       }
@@ -104432,6 +105512,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:13122": [
@@ -104514,6 +105600,12 @@
         "score": 0.0,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": 285.7142857142857,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:5045": [
@@ -104562,6 +105654,12 @@
       {
         "date": "2026-12-20",
         "score": 72.62569832402235,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": 28.98550724637682,
         "qualifies": false,
         "minutes": null
       }
@@ -104730,6 +105828,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:12704": [
@@ -104780,6 +105884,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:5898": [
@@ -104827,6 +105937,12 @@
       },
       {
         "date": "2026-12-20",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -105150,6 +106266,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:5341": [
@@ -105344,6 +106466,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:12628": [
@@ -105391,6 +106519,12 @@
       },
       {
         "date": "2026-12-20",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -105734,6 +106868,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:13551": [
@@ -105834,6 +106974,12 @@
         "score": 79.26023778071334,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": 135.44018058690745,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:11433": [
@@ -105881,6 +107027,12 @@
       },
       {
         "date": "2026-12-20",
+        "score": 0.0,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": 0.0,
         "qualifies": false,
         "minutes": null
@@ -106374,6 +107526,12 @@
         "score": 0.0,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": 0.0,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:1433": [
@@ -106560,6 +107718,12 @@
       {
         "date": "2026-12-20",
         "score": 111.2609575185435,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": 28.823058446757404,
         "qualifies": false,
         "minutes": null
       }
@@ -106938,6 +108102,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:11712": [
@@ -106985,6 +108155,12 @@
       },
       {
         "date": "2026-12-20",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -107370,6 +108546,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:13981": [
@@ -107417,6 +108599,12 @@
       },
       {
         "date": "2026-12-20",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -107520,6 +108708,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:7699": [
@@ -107567,6 +108761,12 @@
       },
       {
         "date": "2026-12-20",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -107666,6 +108866,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:12577": [
@@ -107713,6 +108919,12 @@
       },
       {
         "date": "2026-12-20",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -107863,6 +109075,12 @@
       },
       {
         "date": "2026-12-20",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -108063,6 +109281,12 @@
       },
       {
         "date": "2026-12-20",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -108304,6 +109528,12 @@
         "score": 31.45103645461044,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": 100.72522159548751,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:13412": [
@@ -108410,6 +109640,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:12557": [
@@ -108457,6 +109693,12 @@
       },
       {
         "date": "2026-12-20",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -120886,6 +122128,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:5839": [
@@ -121969,7 +123217,7 @@
       },
       {
         "date": "2026-12-24",
-        "score": 0.0,
+        "score": null,
         "qualifies": false,
         "minutes": null
       }
@@ -123555,7 +124803,7 @@
       },
       {
         "date": "2026-12-25",
-        "score": -2.28,
+        "score": -2.26,
         "qualifies": false,
         "minutes": 9.72
       }
@@ -123629,7 +124877,7 @@
       },
       {
         "date": "2026-12-25",
-        "score": -3.95,
+        "score": -3.94,
         "qualifies": false,
         "minutes": 2.2
       }
@@ -123886,6 +125134,12 @@
         "score": -3.53,
         "qualifies": false,
         "minutes": 6.53
+      },
+      {
+        "date": "2026-12-25",
+        "score": 4.52,
+        "qualifies": false,
+        "minutes": 23.82
       }
     ],
     "nba:2632": [
@@ -124194,6 +125448,12 @@
         "score": -2.0,
         "qualifies": false,
         "minutes": 1.35
+      },
+      {
+        "date": "2026-12-25",
+        "score": -0.61,
+        "qualifies": false,
+        "minutes": 5.8
       }
     ],
     "nba:4895": [
@@ -124818,6 +126078,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:7671": [
@@ -124847,6 +126113,12 @@
       },
       {
         "date": "2026-12-20",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -125260,6 +126532,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:3268": [
@@ -125436,6 +126714,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:11304": [
@@ -125580,6 +126864,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:7787": [
@@ -125627,6 +126917,12 @@
       },
       {
         "date": "2026-12-19",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -125730,6 +127026,12 @@
         "score": 282.4858757062147,
         "qualifies": true,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": 227.7,
+        "qualifies": true,
+        "minutes": null
       }
     ],
     "nfl:8138": [
@@ -125780,11 +127082,23 @@
         "score": 63.95995550611791,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": 63.1578947368421,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:5893": [
       {
         "date": "2026-11-01",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -125835,6 +127149,12 @@
       },
       {
         "date": "2026-12-19",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -126064,6 +127384,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:8774": [
@@ -126105,6 +127431,12 @@
       },
       {
         "date": "2026-12-19",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -126258,6 +127590,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:11930": [
@@ -126355,6 +127693,12 @@
       },
       {
         "date": "2026-12-19",
+        "score": 0.0,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": 0.0,
         "qualifies": false,
         "minutes": null
@@ -126649,6 +127993,12 @@
       },
       {
         "date": "2026-12-19",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -126962,6 +128312,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:12518": [
@@ -127053,6 +128409,12 @@
       },
       {
         "date": "2026-12-19",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -127176,6 +128538,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:10923": [
@@ -127217,6 +128585,12 @@
       },
       {
         "date": "2026-12-19",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -127528,6 +128902,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:13587": [
@@ -127610,6 +128990,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:11824": [
@@ -127657,6 +129043,12 @@
       },
       {
         "date": "2026-12-19",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -127848,6 +129240,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:4981": [
@@ -127936,6 +129334,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:12756": [
@@ -127986,6 +129390,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:13696": [
@@ -128033,6 +129443,12 @@
       },
       {
         "date": "2026-12-19",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -128458,6 +129874,12 @@
         "score": 235.35353535353534,
         "qualifies": true,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": 111.6751269035533,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:12764": [
@@ -128505,6 +129927,12 @@
       },
       {
         "date": "2026-12-19",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -128910,6 +130338,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:12530": [
@@ -129168,6 +130602,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:7627": [
@@ -129203,6 +130643,12 @@
       },
       {
         "date": "2026-12-06",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -129256,6 +130702,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:8487": [
@@ -129291,6 +130743,12 @@
       },
       {
         "date": "2026-12-19",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -129502,6 +130960,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:12912": [
@@ -129643,6 +131107,12 @@
       },
       {
         "date": "2026-12-19",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -129790,6 +131260,12 @@
         "score": 9.819967266775777,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": 218.50393700787401,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:7077": [
@@ -129875,6 +131351,12 @@
       },
       {
         "date": "2026-12-19",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -130204,6 +131686,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:12744": [
@@ -130301,6 +131789,12 @@
       },
       {
         "date": "2026-12-19",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -130618,6 +132112,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:5840": [
@@ -130768,6 +132268,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:8290": [
@@ -130853,6 +132359,12 @@
       },
       {
         "date": "2026-12-19",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -131044,6 +132556,12 @@
         "score": 76.62835249042146,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": 51.369863013698634,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:7670": [
@@ -131091,6 +132609,12 @@
       },
       {
         "date": "2026-12-19",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -131188,6 +132712,12 @@
         "score": 176.22080679405522,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": 26.96629213483146,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:11573": [
@@ -131235,6 +132765,12 @@
       },
       {
         "date": "2026-12-19",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -131388,6 +132924,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:13645": [
@@ -131485,6 +133027,12 @@
       },
       {
         "date": "2026-12-19",
+        "score": 0.0,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": 0.0,
         "qualifies": false,
         "minutes": null
@@ -131720,6 +133268,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:5158": [
@@ -131902,6 +133456,12 @@
         "score": 141.9382141345747,
         "qualifies": true,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": 110.48182586644127,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:7657": [
@@ -132000,6 +133560,12 @@
       {
         "date": "2026-12-19",
         "score": 77.92207792207792,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": 48.148148148148145,
         "qualifies": false,
         "minutes": null
       }
@@ -132228,6 +133794,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:8273": [
@@ -132278,6 +133850,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:12380": [
@@ -132319,6 +133897,12 @@
       },
       {
         "date": "2026-12-19",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -132372,6 +133956,12 @@
         "score": 108.9588377723971,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": 79.45516458569807,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:12397": [
@@ -132419,6 +134009,12 @@
       },
       {
         "date": "2026-12-19",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -132516,6 +134112,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:13694": [
@@ -132563,6 +134165,12 @@
       },
       {
         "date": "2026-12-19",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -132774,6 +134382,12 @@
         "score": 0.0,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": -1666.6666666666667,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:12910": [
@@ -132958,6 +134572,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:8311": [
@@ -133005,6 +134625,12 @@
       },
       {
         "date": "2026-12-19",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -133087,6 +134713,12 @@
       },
       {
         "date": "2026-12-19",
+        "score": 0.0,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": 0.0,
         "qualifies": false,
         "minutes": null
@@ -133310,6 +134942,12 @@
         "score": -25.210084033613445,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": 40.0,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:8469": [
@@ -133457,6 +135095,12 @@
       },
       {
         "date": "2026-12-19",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -134917,6 +136561,12 @@
       },
       {
         "date": "2026-12-19",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -136424,6 +138074,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:13500": [
@@ -137740,12 +139396,6 @@
     ],
     "nba:1987": [
       {
-        "date": "2026-11-18",
-        "score": 2.14,
-        "qualifies": false,
-        "minutes": 12.43
-      },
-      {
         "date": "2026-11-20",
         "score": -0.97,
         "qualifies": false,
@@ -137810,6 +139460,12 @@
         "score": 3.65,
         "qualifies": false,
         "minutes": 11.48
+      },
+      {
+        "date": "2026-12-25",
+        "score": 1.7,
+        "qualifies": false,
+        "minutes": 14.12
       }
     ],
     "nfl:13375": [
@@ -141524,6 +143180,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nba:4749": [
@@ -142170,6 +143832,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:14058": [
@@ -142269,6 +143937,12 @@
       },
       {
         "date": "2026-12-19",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -142798,12 +144472,6 @@
     ],
     "nba:4915": [
       {
-        "date": "2026-11-29",
-        "score": -0.45,
-        "qualifies": false,
-        "minutes": 17.92
-      },
-      {
         "date": "2026-12-01",
         "score": -3.02,
         "qualifies": false,
@@ -142868,6 +144536,12 @@
         "score": -3.36,
         "qualifies": false,
         "minutes": 13.45
+      },
+      {
+        "date": "2026-12-25",
+        "score": -3.23,
+        "qualifies": false,
+        "minutes": 18.17
       }
     ],
     "nfl:11931": [
@@ -144558,6 +146232,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:13904": [
@@ -145083,6 +146763,12 @@
       },
       {
         "date": "2026-12-20",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -145805,7 +147491,7 @@
       },
       {
         "date": "2026-12-24",
-        "score": 0.0,
+        "score": null,
         "qualifies": false,
         "minutes": null
       }
@@ -145987,6 +147673,12 @@
       },
       {
         "date": "2026-12-20",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -146197,6 +147889,12 @@
       },
       {
         "date": "2026-12-19",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -146412,6 +148110,12 @@
         "score": 4.65,
         "qualifies": false,
         "minutes": 28.22
+      },
+      {
+        "date": "2026-12-25",
+        "score": -0.13,
+        "qualifies": false,
+        "minutes": 6.62
       }
     ],
     "nba:2412": [
@@ -146462,6 +148166,12 @@
         "score": 0.22,
         "qualifies": false,
         "minutes": 12.0
+      },
+      {
+        "date": "2026-12-25",
+        "score": 0.65,
+        "qualifies": false,
+        "minutes": 6.62
       }
     ],
     "nfl:7817": [
@@ -146500,6 +148210,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:10977": [
@@ -146511,6 +148227,12 @@
       },
       {
         "date": "2026-12-19",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -146602,6 +148324,12 @@
         "score": 2.67,
         "qualifies": false,
         "minutes": 15.63
+      },
+      {
+        "date": "2026-12-25",
+        "score": 3.38,
+        "qualifies": false,
+        "minutes": 9.25
       }
     ],
     "nba:4874": [
@@ -146616,6 +148344,12 @@
         "score": -0.21,
         "qualifies": false,
         "minutes": 10.13
+      },
+      {
+        "date": "2026-12-25",
+        "score": -1.24,
+        "qualifies": false,
+        "minutes": 4.5
       }
     ],
     "nba:2192": [
@@ -146854,6 +148588,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:11823": [
@@ -146877,6 +148617,12 @@
       },
       {
         "date": "2026-12-19",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -146921,6 +148667,12 @@
       },
       {
         "date": "2026-12-19",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -147061,6 +148813,12 @@
       },
       {
         "date": "2026-12-19",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -147222,12 +148980,6 @@
     ],
     "nba:4813": [
       {
-        "date": "2026-11-14",
-        "score": 2.72,
-        "qualifies": false,
-        "minutes": 26.03
-      },
-      {
         "date": "2026-11-16",
         "score": 2.47,
         "qualifies": false,
@@ -147292,6 +149044,12 @@
         "score": 0.22,
         "qualifies": false,
         "minutes": 5.33
+      },
+      {
+        "date": "2026-12-25",
+        "score": 0.45,
+        "qualifies": false,
+        "minutes": 7.72
       }
     ],
     "nba:2734": [
@@ -147452,6 +149210,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:13957": [
@@ -147481,6 +149245,12 @@
       },
       {
         "date": "2026-12-20",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -148638,6 +150408,12 @@
         "score": 1.62,
         "qualifies": false,
         "minutes": 11.63
+      },
+      {
+        "date": "2026-12-25",
+        "score": 0.27,
+        "qualifies": false,
+        "minutes": 4.63
       }
     ],
     "nba:4900": [
@@ -149296,12 +151072,6 @@
     ],
     "nba:2492": [
       {
-        "date": "2026-11-21",
-        "score": 2.22,
-        "qualifies": false,
-        "minutes": 11.47
-      },
-      {
         "date": "2026-11-23",
         "score": 1.88,
         "qualifies": false,
@@ -149366,6 +151136,12 @@
         "score": -3.23,
         "qualifies": false,
         "minutes": 12.63
+      },
+      {
+        "date": "2026-12-25",
+        "score": -0.51,
+        "qualifies": false,
+        "minutes": 22.92
       }
     ],
     "nba:2732": [
@@ -149814,6 +151590,12 @@
         "score": 164.81994459833794,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": 88.60759493670885,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:8332": [
@@ -150051,6 +151833,12 @@
       },
       {
         "date": "2026-12-20",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -150324,6 +152112,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:13486": [
@@ -150410,6 +152204,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:13461": [
@@ -150479,6 +152279,12 @@
       },
       {
         "date": "2026-12-19",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-25",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -151806,6 +153612,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:5856": [
@@ -152010,6 +153822,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:12451": [
@@ -152129,7 +153947,7 @@
       },
       {
         "date": "2026-12-25",
-        "score": 6.5,
+        "score": 6.49,
         "qualifies": true,
         "minutes": 22.37
       }
@@ -152274,6 +154092,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:1088": [
@@ -152347,7 +154171,7 @@
       },
       {
         "date": "2026-12-24",
-        "score": 0.0,
+        "score": null,
         "qualifies": false,
         "minutes": null
       }
@@ -152478,6 +154302,12 @@
         "score": null,
         "qualifies": false,
         "minutes": null
+      },
+      {
+        "date": "2026-12-25",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
       }
     ],
     "nfl:13066": [
@@ -152594,6 +154424,14 @@
         "score": -2.76,
         "qualifies": false,
         "minutes": 4.22
+      }
+    ],
+    "nba:2755": [
+      {
+        "date": "2026-12-25",
+        "score": 1.22,
+        "qualifies": false,
+        "minutes": 5.8
       }
     ]
   }
