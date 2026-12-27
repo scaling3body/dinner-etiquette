@@ -6992,8 +6992,13 @@
       "score_version": 2
     },
     "4147": {
+      "count": 2,
+      "baseline": 28.6,
+      "score_version": 2
+    },
+    "12518": {
       "count": 1,
-      "baseline": 19.3,
+      "baseline": 14.3,
       "score_version": 2
     }
   },
@@ -7058,6 +7063,16 @@
     "2715": {
       "count": 1,
       "baseline": 8.31,
+      "score_version": 2
+    },
+    "2285": {
+      "count": 1,
+      "baseline": 6.38,
+      "score_version": 2
+    },
+    "2131": {
+      "count": 1,
+      "baseline": 7.12,
       "score_version": 2
     }
   }
