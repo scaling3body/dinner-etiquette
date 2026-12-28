@@ -7130,6 +7130,26 @@
       "count": 1,
       "baseline": 14.0,
       "score_version": 2
+    },
+    "8137": {
+      "count": 1,
+      "baseline": 21.3,
+      "score_version": 2
+    },
+    "11786": {
+      "count": 1,
+      "baseline": 18.0,
+      "score_version": 2
+    },
+    "11593": {
+      "count": 1,
+      "baseline": 15.3,
+      "score_version": 2
+    },
+    "KC": {
+      "count": 1,
+      "baseline": 13.0,
+      "score_version": 2
     }
   },
   "nba-2026-12-25": {
@@ -7235,6 +7255,71 @@
     "2308": {
       "count": 1,
       "baseline": 7.14,
+      "score_version": 2
+    },
+    "1739": {
+      "count": 1,
+      "baseline": 9.77,
+      "score_version": 2
+    },
+    "2488": {
+      "count": 1,
+      "baseline": 7.6,
+      "score_version": 2
+    },
+    "1178": {
+      "count": 1,
+      "baseline": 6.1,
+      "score_version": 2
+    },
+    "4864": {
+      "count": 1,
+      "baseline": 9.59,
+      "score_version": 2
+    },
+    "1945": {
+      "count": 1,
+      "baseline": 6.08,
+      "score_version": 2
+    },
+    "2009": {
+      "count": 1,
+      "baseline": 9.26,
+      "score_version": 2
+    },
+    "4754": {
+      "count": 1,
+      "baseline": 8.57,
+      "score_version": 2
+    },
+    "4759": {
+      "count": 1,
+      "baseline": 13.38,
+      "score_version": 2
+    },
+    "1752": {
+      "count": 1,
+      "baseline": 6.55,
+      "score_version": 2
+    },
+    "2126": {
+      "count": 1,
+      "baseline": 14.84,
+      "score_version": 2
+    },
+    "2159": {
+      "count": 1,
+      "baseline": 6.05,
+      "score_version": 2
+    },
+    "1941": {
+      "count": 1,
+      "baseline": 9.94,
+      "score_version": 2
+    },
+    "2335": {
+      "count": 1,
+      "baseline": 9.87,
       "score_version": 2
     }
   }
