@@ -49813,7 +49813,7 @@
       },
       {
         "date": "2026-12-28",
-        "score": 168.5,
+        "score": 168.46652267818573,
         "qualifies": true,
         "minutes": null
       }
@@ -68436,6 +68436,12 @@
       {
         "date": "2026-12-13",
         "score": 0.0,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-28",
+        "score": null,
         "qualifies": false,
         "minutes": null
       }
@@ -132133,6 +132139,12 @@
       },
       {
         "date": "2026-12-20",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-27",
         "score": null,
         "qualifies": false,
         "minutes": null
