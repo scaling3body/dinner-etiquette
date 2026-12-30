@@ -7364,5 +7364,37 @@
       "baseline": 11.87,
       "score_version": 2
     }
+  },
+  "nba-2026-12-29": {
+    "4876": {
+      "count": 1,
+      "baseline": 7.63,
+      "score_version": 2
+    },
+    "2317": {
+      "count": 1,
+      "baseline": 7.46,
+      "score_version": 2
+    },
+    "1866": {
+      "count": 1,
+      "baseline": 7.21,
+      "score_version": 2
+    },
+    "2036": {
+      "count": 1,
+      "baseline": 12.13,
+      "score_version": 2
+    },
+    "2449": {
+      "count": 1,
+      "baseline": 10.98,
+      "score_version": 2
+    },
+    "4760": {
+      "count": 1,
+      "baseline": 6.32,
+      "score_version": 2
+    }
   }
 }
