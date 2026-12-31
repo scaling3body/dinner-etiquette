@@ -1,212 +1,26 @@
 {
-  "last_started": "2026-12-30T21:47:14.985177+00:00",
+  "last_started": "2026-12-31T01:59:02.522356+00:00",
   "sports": {
     "nba": {
       "sport": "nba",
       "day": "2026-12-30",
-      "status": "idle",
-      "checked_at": "2026-12-30T21:47:16.750013+00:00",
-      "matched": 0
+      "status": "checked",
+      "checked_at": "2026-12-31T01:59:03.879067+00:00",
+      "projections": 126,
+      "stats": 69,
+      "matched": 58,
+      "data_updated_at": "2026-12-31T01:58:56.916000+00:00"
     },
     "nfl": {
       "sport": "nfl",
       "day": "2026-12-30",
       "status": "checked",
-      "checked_at": "2026-12-30T21:47:16.937710+00:00",
+      "checked_at": "2026-12-31T01:59:04.123277+00:00",
       "matched": 2411,
       "week": 16
     }
   },
   "games": [
-    {
-      "id": "401910211",
-      "date": "2026-12-29",
-      "teams": [
-        "ATL",
-        "CHI"
-      ],
-      "week": null,
-      "season": 2027,
-      "season_type": "regular",
-      "matchup": "ATL vs CHI",
-      "state": "post",
-      "final": true,
-      "period": 4,
-      "clock": "12:00",
-      "remaining_seconds": 720.0,
-      "detail": "Final",
-      "source": "ESPN",
-      "fetched_at": "2026-12-30T21:47:16.291927+00:00",
-      "sport": "nba"
-    },
-    {
-      "id": "401910212",
-      "date": "2026-12-29",
-      "teams": [
-        "CHA",
-        "ORL"
-      ],
-      "week": null,
-      "season": 2027,
-      "season_type": "regular",
-      "matchup": "CHA vs ORL",
-      "state": "post",
-      "final": true,
-      "period": 4,
-      "clock": "12:00",
-      "remaining_seconds": 720.0,
-      "detail": "Final",
-      "source": "ESPN",
-      "fetched_at": "2026-12-30T21:47:16.291950+00:00",
-      "sport": "nba"
-    },
-    {
-      "id": "401910213",
-      "date": "2026-12-29",
-      "teams": [
-        "IND",
-        "LAC"
-      ],
-      "week": null,
-      "season": 2027,
-      "season_type": "regular",
-      "matchup": "IND vs LAC",
-      "state": "post",
-      "final": true,
-      "period": 4,
-      "clock": "12:00",
-      "remaining_seconds": 720.0,
-      "detail": "Final",
-      "source": "ESPN",
-      "fetched_at": "2026-12-30T21:47:16.291956+00:00",
-      "sport": "nba"
-    },
-    {
-      "id": "401910214",
-      "date": "2026-12-29",
-      "teams": [
-        "DAL",
-        "MIA"
-      ],
-      "week": null,
-      "season": 2027,
-      "season_type": "regular",
-      "matchup": "DAL vs MIA",
-      "state": "post",
-      "final": true,
-      "period": 4,
-      "clock": "12:00",
-      "remaining_seconds": 720.0,
-      "detail": "Final",
-      "source": "ESPN",
-      "fetched_at": "2026-12-30T21:47:16.291961+00:00",
-      "sport": "nba"
-    },
-    {
-      "id": "401910215",
-      "date": "2026-12-29",
-      "teams": [
-        "MEM",
-        "SAS"
-      ],
-      "week": null,
-      "season": 2027,
-      "season_type": "regular",
-      "matchup": "MEM vs SAS",
-      "state": "post",
-      "final": true,
-      "period": 4,
-      "clock": "12:00",
-      "remaining_seconds": 720.0,
-      "detail": "Final",
-      "source": "ESPN",
-      "fetched_at": "2026-12-30T21:47:16.291969+00:00",
-      "sport": "nba"
-    },
-    {
-      "id": "401910216",
-      "date": "2026-12-29",
-      "teams": [
-        "OKC",
-        "MIL"
-      ],
-      "week": null,
-      "season": 2027,
-      "season_type": "regular",
-      "matchup": "OKC vs MIL",
-      "state": "post",
-      "final": true,
-      "period": 4,
-      "clock": "12:00",
-      "remaining_seconds": 720.0,
-      "detail": "Final",
-      "source": "ESPN",
-      "fetched_at": "2026-12-30T21:47:16.291975+00:00",
-      "sport": "nba"
-    },
-    {
-      "id": "401910217",
-      "date": "2026-12-29",
-      "teams": [
-        "POR",
-        "BKN"
-      ],
-      "week": null,
-      "season": 2027,
-      "season_type": "regular",
-      "matchup": "POR vs BKN",
-      "state": "post",
-      "final": true,
-      "period": 4,
-      "clock": "12:00",
-      "remaining_seconds": 720.0,
-      "detail": "Final",
-      "source": "ESPN",
-      "fetched_at": "2026-12-30T21:47:16.291978+00:00",
-      "sport": "nba"
-    },
-    {
-      "id": "401910218",
-      "date": "2026-12-29",
-      "teams": [
-        "SAC",
-        "PHI"
-      ],
-      "week": null,
-      "season": 2027,
-      "season_type": "regular",
-      "matchup": "SAC vs PHI",
-      "state": "post",
-      "final": true,
-      "period": 4,
-      "clock": "12:00",
-      "remaining_seconds": 720.0,
-      "detail": "Final",
-      "source": "ESPN",
-      "fetched_at": "2026-12-30T21:47:16.291980+00:00",
-      "sport": "nba"
-    },
-    {
-      "id": "401910219",
-      "date": "2026-12-29",
-      "teams": [
-        "LAL",
-        "HOU"
-      ],
-      "week": null,
-      "season": 2027,
-      "season_type": "regular",
-      "matchup": "LAL vs HOU",
-      "state": "post",
-      "final": true,
-      "period": 4,
-      "clock": "12:00",
-      "remaining_seconds": 720.0,
-      "detail": "Final",
-      "source": "ESPN",
-      "fetched_at": "2026-12-30T21:47:16.291982+00:00",
-      "sport": "nba"
-    },
     {
       "id": "401910220",
       "date": "2026-12-30",
@@ -218,14 +32,14 @@
       "season": 2027,
       "season_type": "regular",
       "matchup": "DET vs NOP",
-      "state": "pre",
+      "state": "in",
       "final": false,
-      "period": 0,
-      "clock": "0.0",
-      "remaining_seconds": 0.0,
-      "detail": "12/30 - 7:00 PM EST",
+      "period": 3,
+      "clock": "1:27",
+      "remaining_seconds": 87.0,
+      "detail": "1:27 - 3rd",
       "source": "ESPN",
-      "fetched_at": "2026-12-30T21:47:16.749902+00:00",
+      "fetched_at": "2026-12-31T01:59:03.878933+00:00",
       "sport": "nba"
     },
     {
@@ -239,14 +53,14 @@
       "season": 2027,
       "season_type": "regular",
       "matchup": "TOR vs WAS",
-      "state": "pre",
+      "state": "in",
       "final": false,
-      "period": 0,
+      "period": 2,
       "clock": "0.0",
       "remaining_seconds": 0.0,
-      "detail": "12/30 - 7:30 PM EST",
+      "detail": "Halftime",
       "source": "ESPN",
-      "fetched_at": "2026-12-30T21:47:16.749912+00:00",
+      "fetched_at": "2026-12-31T01:59:03.878949+00:00",
       "sport": "nba"
     },
     {
@@ -260,14 +74,14 @@
       "season": 2027,
       "season_type": "regular",
       "matchup": "CHI vs BOS",
-      "state": "pre",
+      "state": "in",
       "final": false,
-      "period": 0,
-      "clock": "0.0",
-      "remaining_seconds": 0.0,
-      "detail": "12/30 - 8:00 PM EST",
+      "period": 2,
+      "clock": "4:43",
+      "remaining_seconds": 283.0,
+      "detail": "4:43 - 2nd",
       "source": "ESPN",
-      "fetched_at": "2026-12-30T21:47:16.749915+00:00",
+      "fetched_at": "2026-12-31T01:59:03.878965+00:00",
       "sport": "nba"
     },
     {
@@ -288,7 +102,7 @@
       "remaining_seconds": 0.0,
       "detail": "12/30 - 9:00 PM EST",
       "source": "ESPN",
-      "fetched_at": "2026-12-30T21:47:16.749918+00:00",
+      "fetched_at": "2026-12-31T01:59:03.878970+00:00",
       "sport": "nba"
     },
     {
@@ -309,7 +123,7 @@
       "remaining_seconds": 0.0,
       "detail": "12/30 - 9:00 PM EST",
       "source": "ESPN",
-      "fetched_at": "2026-12-30T21:47:16.749921+00:00",
+      "fetched_at": "2026-12-31T01:59:03.878978+00:00",
       "sport": "nba"
     },
     {
@@ -330,7 +144,7 @@
       "remaining_seconds": 0.0,
       "detail": "12/30 - 10:00 PM EST",
       "source": "ESPN",
-      "fetched_at": "2026-12-30T21:47:16.749923+00:00",
+      "fetched_at": "2026-12-31T01:59:03.878983+00:00",
       "sport": "nba"
     },
     {
@@ -351,7 +165,7 @@
       "remaining_seconds": 0.0,
       "detail": "Final",
       "source": "ESPN",
-      "fetched_at": "2026-12-30T21:47:16.895989+00:00",
+      "fetched_at": "2026-12-31T01:59:04.079295+00:00",
       "sport": "nfl"
     }
   ],
@@ -420,32 +234,30 @@
       "checked_at": "2026-12-30T21:47:16.292172+00:00",
       "final_seen_at": "2026-12-30T09:45:51.058744+00:00",
       "complete": true
+    },
+    "2026-12-30": {
+      "checked_at": "2026-12-31T01:59:03.879092+00:00",
+      "final_seen_at": null,
+      "complete": false
     }
   },
-  "last_completed": "2026-12-30T21:47:17.152460+00:00",
+  "last_completed": "2026-12-31T01:59:05.025226+00:00",
   "checks": [
     {
       "sport": "nba",
-      "day": "2026-12-29",
-      "status": "checked",
-      "checked_at": "2026-12-30T21:47:16.292125+00:00",
-      "projections": 200,
-      "stats": 220,
-      "matched": 187,
-      "data_updated_at": "2026-12-30T07:20:27.606000+00:00"
-    },
-    {
-      "sport": "nba",
       "day": "2026-12-30",
-      "status": "idle",
-      "checked_at": "2026-12-30T21:47:16.750013+00:00",
-      "matched": 0
+      "status": "checked",
+      "checked_at": "2026-12-31T01:59:03.879067+00:00",
+      "projections": 126,
+      "stats": 69,
+      "matched": 58,
+      "data_updated_at": "2026-12-31T01:58:56.916000+00:00"
     },
     {
       "sport": "nfl",
       "day": "2026-12-30",
       "status": "checked",
-      "checked_at": "2026-12-30T21:47:16.937710+00:00",
+      "checked_at": "2026-12-31T01:59:04.123277+00:00",
       "matched": 2411,
       "week": 16
     }
