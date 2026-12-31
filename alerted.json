@@ -7483,5 +7483,17 @@
       "baseline": 8.76,
       "score_version": 2
     }
+  },
+  "nba-2026-12-31": {
+    "1486": {
+      "count": 1,
+      "baseline": 6.04,
+      "score_version": 2
+    },
+    "2722": {
+      "count": 1,
+      "baseline": 11.49,
+      "score_version": 2
+    }
   }
 }
