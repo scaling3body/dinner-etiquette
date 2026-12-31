@@ -7462,5 +7462,26 @@
       "score_version": 2
     }
   },
-  "nba-2026-12-30": {}
+  "nba-2026-12-30": {
+    "1913": {
+      "count": 1,
+      "baseline": 8.57,
+      "score_version": 2
+    },
+    "1907": {
+      "count": 1,
+      "baseline": 12.07,
+      "score_version": 2
+    },
+    "2445": {
+      "count": 1,
+      "baseline": 6.96,
+      "score_version": 2
+    },
+    "1711": {
+      "count": 1,
+      "baseline": 8.76,
+      "score_version": 2
+    }
+  }
 }
