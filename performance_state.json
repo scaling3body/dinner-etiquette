@@ -50295,7 +50295,7 @@
       },
       {
         "date": "2026-12-31",
-        "score": 248.6,
+        "score": 248.63760217983653,
         "qualifies": true,
         "minutes": null
       }
@@ -50711,7 +50711,7 @@
       },
       {
         "date": "2026-12-31",
-        "score": 189.3,
+        "score": 189.2744479495268,
         "qualifies": true,
         "minutes": null
       }
@@ -58487,7 +58487,7 @@
       },
       {
         "date": "2026-12-31",
-        "score": 234.7,
+        "score": 234.65346534653463,
         "qualifies": true,
         "minutes": null
       }
@@ -67525,6 +67525,12 @@
       },
       {
         "date": "2026-12-26",
+        "score": null,
+        "qualifies": false,
+        "minutes": null
+      },
+      {
+        "date": "2026-12-31",
         "score": null,
         "qualifies": false,
         "minutes": null
@@ -83543,7 +83549,7 @@
       },
       {
         "date": "2026-12-31",
-        "score": 137.9,
+        "score": 137.90112749349524,
         "qualifies": true,
         "minutes": null
       }
@@ -85879,7 +85885,7 @@
       },
       {
         "date": "2026-12-31",
-        "score": 194.7,
+        "score": 194.71488178025032,
         "qualifies": true,
         "minutes": null
       }
