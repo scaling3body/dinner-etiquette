@@ -7539,7 +7539,48 @@
       "count": 1,
       "baseline": 8.33,
       "score_version": 2
+    },
+    "2435": {
+      "count": 1,
+      "baseline": 6.64,
+      "score_version": 2
+    },
+    "2431": {
+      "count": 1,
+      "baseline": 10.01,
+      "score_version": 2
+    },
+    "4750": {
+      "count": 1,
+      "baseline": 7.68,
+      "score_version": 2
     }
   },
-  "nfl-2026-17": {}
+  "nfl-2026-17": {
+    "7564": {
+      "count": 1,
+      "baseline": 36.5,
+      "score_version": 2
+    },
+    "7839": {
+      "count": 1,
+      "baseline": 18.0,
+      "score_version": 2
+    },
+    "3198": {
+      "count": 1,
+      "baseline": 23.7,
+      "score_version": 2
+    },
+    "9997": {
+      "count": 1,
+      "baseline": 15.9,
+      "score_version": 2
+    },
+    "12711": {
+      "count": 1,
+      "baseline": 14.0,
+      "score_version": 2
+    }
+  }
 }
