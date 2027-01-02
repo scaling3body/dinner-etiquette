@@ -7582,5 +7582,27 @@
       "baseline": 14.0,
       "score_version": 2
     }
+  },
+  "nba-2027-01-01": {
+    "2438": {
+      "count": 1,
+      "baseline": 6.04,
+      "score_version": 2
+    },
+    "4755": {
+      "count": 1,
+      "baseline": 12.69,
+      "score_version": 2
+    },
+    "2009": {
+      "count": 1,
+      "baseline": 9.33,
+      "score_version": 2
+    },
+    "2565": {
+      "count": 1,
+      "baseline": 7.31,
+      "score_version": 2
+    }
   }
 }
