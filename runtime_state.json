@@ -1,21 +1,21 @@
 {
-  "last_started": "2027-01-02T02:23:10.374915+00:00",
+  "last_started": "2027-01-02T09:23:02.391311+00:00",
   "sports": {
     "nba": {
       "sport": "nba",
       "day": "2027-01-01",
       "status": "checked",
-      "checked_at": "2027-01-02T02:23:12.483753+00:00",
+      "checked_at": "2027-01-02T09:23:03.807334+00:00",
       "projections": 121,
-      "stats": 111,
-      "matched": 94,
-      "data_updated_at": "2027-01-02T02:23:10.958000+00:00"
+      "stats": 146,
+      "matched": 117,
+      "data_updated_at": "2027-01-02T07:20:30.382000+00:00"
     },
     "nfl": {
       "sport": "nfl",
-      "day": "2027-01-01",
+      "day": "2027-01-02",
       "status": "checked",
-      "checked_at": "2027-01-02T02:23:12.764127+00:00",
+      "checked_at": "2027-01-02T09:23:03.926971+00:00",
       "matched": 145,
       "week": 17
     }
@@ -39,7 +39,7 @@
       "remaining_seconds": 720.0,
       "detail": "Final",
       "source": "ESPN",
-      "fetched_at": "2027-01-02T02:23:12.483547+00:00",
+      "fetched_at": "2027-01-02T09:23:03.807138+00:00",
       "sport": "nba"
     },
     {
@@ -53,14 +53,14 @@
       "season": 2027,
       "season_type": "regular",
       "matchup": "DET vs ORL",
-      "state": "in",
-      "final": false,
-      "period": 3,
-      "clock": "1:52",
-      "remaining_seconds": 112.0,
-      "detail": "1:52 - 3rd",
+      "state": "post",
+      "final": true,
+      "period": 4,
+      "clock": "12:00",
+      "remaining_seconds": 720.0,
+      "detail": "Final",
       "source": "ESPN",
-      "fetched_at": "2027-01-02T02:23:12.483568+00:00",
+      "fetched_at": "2027-01-02T09:23:03.807157+00:00",
       "sport": "nba"
     },
     {
@@ -74,14 +74,14 @@
       "season": 2027,
       "season_type": "regular",
       "matchup": "TOR vs LAC",
-      "state": "in",
-      "final": false,
-      "period": 3,
-      "clock": "37.7",
-      "remaining_seconds": 37.7,
-      "detail": "37.7 - 3rd",
+      "state": "post",
+      "final": true,
+      "period": 4,
+      "clock": "12:00",
+      "remaining_seconds": 720.0,
+      "detail": "Final",
       "source": "ESPN",
-      "fetched_at": "2027-01-02T02:23:12.483576+00:00",
+      "fetched_at": "2027-01-02T09:23:03.807164+00:00",
       "sport": "nba"
     },
     {
@@ -95,14 +95,14 @@
       "season": 2027,
       "season_type": "regular",
       "matchup": "MIL vs PHI",
-      "state": "in",
-      "final": false,
-      "period": 2,
-      "clock": "0.0",
-      "remaining_seconds": 0.0,
-      "detail": "Halftime",
+      "state": "post",
+      "final": true,
+      "period": 4,
+      "clock": "12:00",
+      "remaining_seconds": 720.0,
+      "detail": "Final",
       "source": "ESPN",
-      "fetched_at": "2027-01-02T02:23:12.483582+00:00",
+      "fetched_at": "2027-01-02T09:23:03.807169+00:00",
       "sport": "nba"
     },
     {
@@ -116,14 +116,14 @@
       "season": 2027,
       "season_type": "regular",
       "matchup": "HOU vs DAL",
-      "state": "in",
-      "final": false,
-      "period": 2,
-      "clock": "6:56",
-      "remaining_seconds": 416.0,
-      "detail": "6:56 - 2nd",
+      "state": "post",
+      "final": true,
+      "period": 4,
+      "clock": "12:00",
+      "remaining_seconds": 720.0,
+      "detail": "Final",
       "source": "ESPN",
-      "fetched_at": "2027-01-02T02:23:12.483593+00:00",
+      "fetched_at": "2027-01-02T09:23:03.807178+00:00",
       "sport": "nba"
     },
     {
@@ -137,15 +137,57 @@
       "season": 2027,
       "season_type": "regular",
       "matchup": "UTA vs BOS",
+      "state": "post",
+      "final": true,
+      "period": 4,
+      "clock": "12:00",
+      "remaining_seconds": 720.0,
+      "detail": "Final",
+      "source": "ESPN",
+      "fetched_at": "2027-01-02T09:23:03.807183+00:00",
+      "sport": "nba"
+    },
+    {
+      "id": "401873160",
+      "date": "2027-01-02",
+      "teams": [
+        "JAX",
+        "WAS"
+      ],
+      "week": 17,
+      "season": 2026,
+      "season_type": "regular",
+      "matchup": "JAX vs WAS",
       "state": "pre",
       "final": false,
       "period": 0,
-      "clock": "0.0",
+      "clock": "0:00",
       "remaining_seconds": 0.0,
-      "detail": "1/1 - 9:30 PM EST",
+      "detail": "1/2 - 4:30 PM EST",
       "source": "ESPN",
-      "fetched_at": "2027-01-02T02:23:12.483599+00:00",
-      "sport": "nba"
+      "fetched_at": "2027-01-02T09:23:03.843079+00:00",
+      "sport": "nfl"
+    },
+    {
+      "id": "401873158",
+      "date": "2027-01-02",
+      "teams": [
+        "LAC",
+        "KC"
+      ],
+      "week": 17,
+      "season": 2026,
+      "season_type": "regular",
+      "matchup": "LAC vs KC",
+      "state": "pre",
+      "final": false,
+      "period": 0,
+      "clock": "0:00",
+      "remaining_seconds": 0.0,
+      "detail": "1/2 - 8:00 PM EST",
+      "source": "ESPN",
+      "fetched_at": "2027-01-02T09:23:03.843093+00:00",
+      "sport": "nfl"
     },
     {
       "id": "401873156",
@@ -165,7 +207,7 @@
       "remaining_seconds": 0.0,
       "detail": "Final/OT",
       "source": "ESPN",
-      "fetched_at": "2027-01-02T02:23:12.626520+00:00",
+      "fetched_at": "2027-01-02T09:23:03.896972+00:00",
       "sport": "nfl"
     }
   ],
@@ -236,28 +278,28 @@
       "complete": true
     },
     "2027-01-01": {
-      "checked_at": "2027-01-02T02:23:12.483801+00:00",
-      "final_seen_at": null,
+      "checked_at": "2027-01-02T09:23:03.807387+00:00",
+      "final_seen_at": "2027-01-02T09:23:03.807386+00:00",
       "complete": false
     }
   },
-  "last_completed": "2027-01-02T02:23:13.876744+00:00",
+  "last_completed": "2027-01-02T09:23:04.637559+00:00",
   "checks": [
     {
       "sport": "nba",
       "day": "2027-01-01",
       "status": "checked",
-      "checked_at": "2027-01-02T02:23:12.483753+00:00",
+      "checked_at": "2027-01-02T09:23:03.807334+00:00",
       "projections": 121,
-      "stats": 111,
-      "matched": 94,
-      "data_updated_at": "2027-01-02T02:23:10.958000+00:00"
+      "stats": 146,
+      "matched": 117,
+      "data_updated_at": "2027-01-02T07:20:30.382000+00:00"
     },
     {
       "sport": "nfl",
-      "day": "2027-01-01",
+      "day": "2027-01-02",
       "status": "checked",
-      "checked_at": "2027-01-02T02:23:12.764127+00:00",
+      "checked_at": "2027-01-02T09:23:03.926971+00:00",
       "matched": 145,
       "week": 17
     }
